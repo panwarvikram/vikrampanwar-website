@@ -1,0 +1,1834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Blog — Case Law Updates | Vikram Panwar, Advocate</title>
+  <meta name="description" content="Judgment summaries and case law updates from Punjab & Haryana High Court and the Supreme Court of India, covering Criminal, Civil, MACT & Matrimonial law — by Adv. Vikram Panwar." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://vikrampanwar.com/blog/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vikrampanwar.com/blog/" />
+  <meta property="og:title" content="Blog — Case Law Updates | Vikram Panwar, Advocate" />
+  <meta property="og:description" content="Judgment summaries and case law updates from Punjab & Haryana High Court and the Supreme Court of India." />
+  <meta property="og:site_name" content="vikrampanwar.com" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #1a1a18;
+      --ink-2: #4a4a46;
+      --ink-3: #7a7a74;
+      --ink-4: #b0b0a8;
+      --paper: #f7f4ee;
+      --paper-2: #eeebe2;
+      --rule: rgba(26,26,24,0.1);
+      --serif: 'EB Garamond', Georgia, serif;
+      --sans: 'DM Sans', system-ui, sans-serif;
+      --mono: 'DM Mono', monospace;
+      --max: 820px;
+      --pad: clamp(1.5rem, 5vw, 4rem);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2rem var(--pad);
+      border-bottom: 0.5px solid var(--rule);
+      background: var(--paper);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-name {
+      font-family: var(--serif);
+      font-size: 17px;
+      font-weight: 400;
+      color: var(--ink);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 12px;
+      color: var(--ink-3);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .nav-links a.active,
+    .nav-links a:hover { color: var(--ink); }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 var(--pad);
+    }
+
+    .hero {
+      padding: 4rem var(--pad) 2.5rem;
+      border-bottom: 0.5px solid var(--rule);
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    .hero-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-4);
+      margin-bottom: 1rem;
+    }
+
+    .hero-name {
+      font-family: var(--serif);
+      font-size: clamp(36px, 6vw, 52px);
+      font-weight: 400;
+      line-height: 1.05;
+      color: var(--ink);
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-bio {
+      font-size: 15px;
+      color: var(--ink-2);
+      line-height: 1.8;
+      max-width: 580px;
+    }
+
+    .section {
+      padding: 2.5rem var(--pad);
+      border-bottom: 0.5px solid var(--rule);
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-4);
+      margin-bottom: 1.5rem;
+    }
+
+    .post-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .post-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      padding: 1.75rem 0;
+      border-bottom: 0.5px solid var(--rule);
+      transition: opacity 0.15s;
+    }
+
+    .post-list .post-card:last-child { border-bottom: none; }
+
+    .post-card:hover { opacity: 0.7; }
+
+    .post-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .post-category {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+      border: 0.5px solid var(--ink-4);
+      border-radius: 3px;
+      padding: 3px 9px;
+    }
+
+    .post-date {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-4);
+    }
+
+    .post-card h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 22px;
+      line-height: 1.3;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .post-card p {
+      font-size: 13px;
+      color: var(--ink-3);
+      line-height: 1.6;
+      max-width: 620px;
+    }
+
+    .post-cite {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-4);
+      margin-top: 8px;
+    }
+
+    footer {
+      padding: 2rem var(--pad);
+      text-align: center;
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    footer p {
+      font-size: 11px;
+      color: var(--ink-4);
+      letter-spacing: 0.04em;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero { animation: fadeUp 0.6s ease both; }
+    .section { animation: fadeUp 0.6s ease 0.1s both; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-name" href="/" style="text-decoration:none;color:inherit;">Vikram Panwar, Advocate</a>
+    <ul class="nav-links">
+      <li><a href="/#tools">Tools</a></li>
+      <li><a href="/#bare-acts">Bare Acts</a></li>
+      <li><a href="/blog/" class="active">Blog</a></li>
+      <li><a href="/tools/bar-directory">Bar Directory</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <p class="hero-eyebrow">Case Law Updates</p>
+    <h1 class="hero-name">Blog</h1>
+    <p class="hero-bio">Plain-language summaries of recent Punjab &amp; Haryana High Court and Supreme Court judgments — Criminal, Civil, MACT and Matrimonial law — written for practitioners and litigants in Haryana.</p>
+  </div>
+
+  <div class="section">
+    <p class="section-label">Recent posts</p>
+    <div class="post-list">
+      <a class="post-card" href="/blog/165-senior-intelligence-officer-v-mohammed-kamran-parallel-bail-remedies-suppression-abuse-of-process-gst-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">26 October 2026</span>
+        </div>
+        <h2>Senior Intelligence Officer v. Mohammed Kamran: Supreme Court Says Chasing Arrest and Bail Remedies in Parallel Without Full Disclosure Is Abuse of Process</h2>
+        <p>Justices Datta and Nagu send a &#8377;43 crore GST fraud accused&#8217;s bail plea back to the Karnataka High Court, deprecating suppression of earlier refusals and a vacation-time listing.</p>
+        <p class="post-cite">2026 INSC 1140 &middot; Justice Dipankar Datta &amp; Justice Sheel Nagu &middot; CGST Act Sections 132, 135</p>
+      </a>
+      <a class="post-card" href="/blog/164-madhu-kudapa-v-lodha-healthy-constructions-homebuyer-refund-interest-rent-double-compensation-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">26 October 2026</span>
+        </div>
+        <h2>Madhu Kudapa v. Lodha Healthy Constructions: Supreme Court Says a Homebuyer Who Takes a Refund With Interest Cannot Also Claim Rent for the Same Builder Delay</h2>
+        <p>Justices Narasimha and Aradhe fix a &#8377;15 lakh lump-sum award, hold that interest and rent for the same delay would be double compensation, and stress that rent losses must be pleaded and proved.</p>
+        <p class="post-cite">2026 INSC 1131 &middot; Justice P.S. Narasimha &amp; Justice Alok Aradhe &middot; Consumer Protection Act, 1986; Section 73 Contract Act</p>
+      </a>
+      <a class="post-card" href="/blog/163-chavan-dharmendar-v-state-of-telangana-sc-st-act-bank-officers-rbi-guidelines-fir-quashed-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">22 October 2026</span>
+        </div>
+        <h2>Chavan Dharmendar v. State of Telangana: Supreme Court Says Breach of RBI Guidelines Cannot Be Prosecuted as an SC/ST Act Offence Without Specific Caste-Based Allegations</h2>
+        <p>Justices Pardiwala and Vinod Chandran quash an FIR against SBI officers, holding that regulatory lapses in dealing with an SC/ST-run borrower are for the DRT, not a criminal court.</p>
+        <p class="post-cite">2026 INSC 1133 &middot; Justice J.B. Pardiwala &amp; Justice K. Vinod Chandran &middot; Section 3(1)(q) SC/ST Act</p>
+      </a>
+      <a class="post-card" href="/blog/162-alladin-charities-v-mohammed-saleem-order-21-rule-97-cpc-third-party-objection-full-inquiry-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">22 October 2026</span>
+        </div>
+        <h2>Alladin Charities v. Mohammed Saleem: Supreme Court Says an Executing Court Must Hold a Full Inquiry Into a Third Party&#8217;s Title Under Order XXI Rule 97 CPC</h2>
+        <p>A Waqf trust resisting delivery of possession under a specific-performance decree is entitled to a full Rule 101 inquiry, and a decree-holder cannot bypass it through repeated warrants under Rule 35.</p>
+        <p class="post-cite">2026 INSC 1122 &middot; Justice S.V.N. Bhatti &amp; Justice N.V. Anjaria &middot; Order XXI Rules 35, 97, 99, 101 CPC</p>
+      </a>
+      <a class="post-card" href="/blog/160-sanjeev-arora-v-enforcement-directorate-fema-search-cognizable-offence-pmla-bail-phhc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">22 October 2026</span>
+        </div>
+        <h2>Sanjeev Arora v. Enforcement Directorate: P&amp;H High Court Says the ED Can Report a Cognizable Offence Found in a FEMA Search to Police, and the FIR Can Anchor a PMLA Case</h2>
+        <p>Justice Kuldeep Tiwari refuses bail in the &#8377;102.50 crore iPhone-export case, holding no special statutory provision is needed for the ED to alert police and that the Section 45 PMLA twin conditions were not met.</p>
+        <p class="post-cite">CRM-M-34651-2026 &middot; Justice Kuldeep Tiwari &middot; PMLA Sections 19, 45, 66</p>
+      </a>
+      <a class="post-card" href="/blog/161-a-v-state-of-punjab-habeas-corpus-custody-six-year-old-daughter-mother-phhc">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">22 October 2026</span>
+        </div>
+        <h2>A v. State of Punjab: P&amp;H High Court Restores a Six-Year-Old Girl&#8217;s Interim Custody to Her Mother, Says Habeas Corpus Can Be Used in the Child&#8217;s Interest</h2>
+        <p>Where relatives took a six-year-old from her mother with the father in Kuwait, Justice Sumeet Goel holds custody should be with the mother for now, stressing maternal care and the child&#8217;s welfare over parental status.</p>
+        <p class="post-cite">CRWP-279-2026 &middot; Justice Sumeet Goel &middot; Article 226 / BNSS Section 528</p>
+      </a>
+      <a class="post-card" href="/blog/159-chittibarika-chandra-shekar-v-state-of-telangana-refusal-to-marry-abetment-suicide-section-306-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">20 October 2026</span>
+        </div>
+        <h2>Chittibarika Chandra Shekar v. State of Telangana: Supreme Court Says Refusing to Marry a Live-In Partner Is Not, By Itself, Abetment of Suicide</h2>
+        <p>The Supreme Court quashes Section 306 IPC proceedings against six accused, holding that a refusal to marry followed by suicide shows no instigation or intention to drive the woman to take her life.</p>
+        <p class="post-cite">2026 LiveLaw (SC) 1029 &middot; Justices J.B. Pardiwala &amp; K. Vinod Chandran &middot; IPC Section 306 / BNS Section 108</p>
+      </a>
+      <a class="post-card" href="/blog/158-gopal-pathak-v-nitin-pappu-section-72-bsa-court-compare-signatures-handwriting-expert-will-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">20 October 2026</span>
+        </div>
+        <h2>Gopal Pathak v. Nitin @ Pappu: Supreme Court Says Courts Must Compare Disputed Signatures Themselves and Cannot Routinely Call a Handwriting Expert</h2>
+        <p>In a Will dispute from Gwalior, the Supreme Court holds that Section 72 of the BSA puts the duty of comparing signatures on the court, and that expert opinion is not binding or mandatory.</p>
+        <p class="post-cite">2026 LiveLaw (SC) 1018 &middot; Justices Ahsanuddin Amanullah &amp; Manmohan &middot; BSA Sections 39, 72</p>
+      </a>
+      <a class="post-card" href="/blog/157-rano-singh-v-gurbax-singh-suit-for-possession-cloud-on-title-agreement-to-sell-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">19 October 2026</span>
+        </div>
+        <h2>Rano Singh v. Gurbax Singh: Supreme Court Says an Agreement to Sell Gives No Title and a Bare Suit for Possession Cannot Stand Against a Registered Sale Deed</h2>
+        <p>A Friends Colony plot dispute that began in 1952 ends with the Supreme Court holding that heirs relying only on an agreement to sell must seek a declaration and cancellation of the registered deed, and that delay and estoppel closed the door anyway.</p>
+        <p class="post-cite">2026 INSC 1137 &middot; Justices Aravind Kumar &amp; Vipul M. Pancholi &middot; TPA Sections 53A, 54</p>
+      </a>
+      <a class="post-card" href="/blog/156-sunil-kumar-v-iffco-tokio-functional-disability-100-percent-attendant-charges-mact-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">19 October 2026</span>
+        </div>
+        <h2>Sunil Kumar v. IFFCO Tokio General Insurance: Supreme Court Treats a 75.5% Medical Disability as 100% Functional and Raises a MACT Award From &#8377;36 Lakh to &#8377;77.84 Lakh</h2>
+        <p>The Court separates medical disability from functional disability for a brain-injury claimant who needs a lifelong attendant, and replaces a token attendant award with a multiplier-based sum.</p>
+        <p class="post-cite">2026 INSC 1145 &middot; Justices S.V.N. Bhatti &amp; N.V. Anjaria &middot; Motor Vehicles Act Sections 166, 168</p>
+      </a>
+      <a class="post-card" href="/blog/155-p-v-state-of-west-bengal-498a-in-laws-quashed-omnibus-allegations-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">18 October 2026</span>
+        </div>
+        <h2>P &amp; Anr. v. State of West Bengal: Supreme Court Quashes a Section 498A Case Against a Husband&#8217;s Parents, Holding Omnibus Allegations With No Overt Act Cannot Sustain a Criminal Trial</h2>
+        <p>The Supreme Court ends dowry and cruelty proceedings against two in-laws because the complaint named them without a single specific act, date or independent witness, while leaving the husband&#8217;s trial untouched.</p>
+        <p class="post-cite">2026 INSC 1087 &middot; Justices N. Kotiswar Singh &amp; N.V. Anjaria &middot; Section 498A IPC</p>
+      </a>
+      <a class="post-card" href="/blog/154-amit-kumar-v-state-of-punjab-habeas-corpus-father-custody-guardianship-pending-phhc">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">18 October 2026</span>
+        </div>
+        <h2>Amit Kumar v. State of Punjab: P&amp;H High Court Says Being the Biological Father Alone Does Not Justify Habeas Corpus for a Child&#8217;s Custody While a Guardianship Case Is Pending</h2>
+        <p>A widowed father&#8217;s writ for his son&#8217;s return from the maternal family is dismissed; disputed welfare questions belong to the Guardians and Wards Act court, not to summary writ jurisdiction.</p>
+        <p class="post-cite">CRWP-8138-2024 &middot; Justice Sumeet Goel &middot; Article 226 / Guardians and Wards Act</p>
+      </a>
+      <a class="post-card" href="/blog/153-avtar-singh-v-des-raj-and-co-section-348-bnss-recall-witness-cheque-bounce-phhc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">16 October 2026</span>
+        </div>
+        <h2>Avtar Singh v. M/s Des Raj &amp; Co.: P&amp;H High Court Says Section 348 BNSS Cannot Be Used to Reopen and Rebuild a Defence After Evidence Is Closed in a Cheque Bounce Case</h2>
+        <p>The High Court refuses to let an accused in a Section 138 complaint reopen closed defence evidence, recall a witness and call a handwriting expert as an afterthought.</p>
+        <p class="post-cite">CRM-M-54995-2026 &middot; Justice Sumeet Goel &middot; Section 348 BNSS</p>
+      </a>
+      <a class="post-card" href="/blog/152-hem-raj-v-state-of-haryana-death-sentence-set-aside-hisar-child-murder-disclosure-statement-phhc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">16 October 2026</span>
+        </div>
+        <h2>Hem Raj v. State of Haryana: P&amp;H High Court Sets Aside a Death Sentence in a 2018 Hisar Child-Murder Case, Holding a Resiled Section 164 Statement and Doubtful Recoveries Cannot Sustain a Conviction</h2>
+        <p>A Division Bench acquits a death-row convict after finding the body unproved, the recoveries doubtful and the Childline record pointing to someone else.</p>
+        <p class="post-cite">MRC-2-2022 with CRA-D-250-2022 &middot; Justices Anoop Chitkara &amp; Harmeet Singh Deol &middot; Sections 302, 201 IPC</p>
+      </a>
+      <a class="post-card" href="/blog/151-haramani-sahoo-v-lalita-nayak-order-6-rule-17-cpc-amendment-due-diligence-real-controversy">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">14 October 2026</span>
+        </div>
+        <h2>Haramani Sahoo v. Lalita Nayak: Supreme Court Allows a Plaint Amendment Made 14 Years Into a Title Suit, Holding That New Facts Tied to the Same Dispute Do Not Change the Suit&#8217;s Character</h2>
+        <p>The Supreme Court permits a late plaint amendment pleading a compromise decree the plaintiff learnt of years later, leaving limitation and Order XXIII Rule 3A for the trial court.</p>
+        <p class="post-cite">Civil Appeal No. 13681 of 2026 &middot; Justices B.V. Nagarathna &amp; R. Mahadevan &middot; Order VI Rule 17 CPC</p>
+      </a>
+      <a class="post-card" href="/blog/150-charming-rupon-v-state-of-meghalaya-pocso-dock-identification-fir-omissions-acquittal">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">14 October 2026</span>
+        </div>
+        <h2>Charming Rupon v. State of Meghalaya: Supreme Court Says a Child Victim&#8217;s Failure to Identify the Accused in Court, Plus an Incomplete FIR, Cannot Sustain a POCSO Conviction</h2>
+        <p>The Supreme Court acquits a POCSO accused after the child victim and her cousin failed to identify him in court, holding FIR omissions, an unexamined first witness and tutoring doubts left guilt unproven.</p>
+        <p class="post-cite">2026 INSC 1102 &middot; Justices Vikram Nath &amp; Sandeep Mehta &middot; POCSO acquittal &middot; Sec. 6 POCSO Act</p>
+      </a>
+      <a class="post-card" href="/blog/149-asj-finsolutions-v-vikram-bajaj-emd-forfeiture-ibc-liquidation-auction">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">12 October 2026</span>
+        </div>
+        <h2>M/s ASJ Finsolutions v. Vikram Bajaj: Supreme Court Says an E-Auction Notice Can Justify Forfeiting a Defaulting Bidder&#8217;s &#8377;6.39 Crore Even if the IBC Liquidation Regulations Are Silent</h2>
+        <p>The Supreme Court upholds forfeiture of a defaulting bidder&#8217;s &#8377;6.39 crore in an IBC liquidation e-auction, holding the notice&#8217;s terms govern and a disclosed title dispute is no excuse for non-payment.</p>
+        <p class="post-cite">2026 INSC 1062 &middot; Justices J.B. Pardiwala &amp; K. Vinod Chandran &middot; IBC liquidation &middot; Sch. I, Liquidation Process Regulations, 2016</p>
+      </a>
+      <a class="post-card" href="/blog/148-sterling-holiday-resorts-v-pm-associates-sarfaesi-auction-set-aside-rules-8-9">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">12 October 2026</span>
+        </div>
+        <h2>Sterling Holiday Resorts v. M/s P.M. Associates: Supreme Court Says a SARFAESI Sale Held in Breach of a Restraint Order and the 30-Day Notice Period Has &ldquo;No Sanctity&rdquo;</h2>
+        <p>The Supreme Court sets aside the SARFAESI auction of an Ooty resort, holding bids taken during a DRAT restraint and a sale concluded before the 30-day period ran cannot be saved by a sale certificate.</p>
+        <p class="post-cite">2026 INSC 1071 &middot; Justices P.S. Narasimha &amp; Alok Aradhe &middot; SARFAESI Act s. 13(8) &middot; Rules 8 &amp; 9, SEE Rules 2002</p>
+      </a>
+      <a class="post-card" href="/blog/147-awadhesh-singh-gautam-v-state-of-chhattisgarh-cross-contract-recovery-disputed-overpayment-not-debt">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">11 October 2026</span>
+        </div>
+        <h2>M/s Awadhesh Singh Gautam v. State of Chhattisgarh: Supreme Court Says a Disputed Overpayment Claim Is Not a Debt and Cannot Be Recovered From a Contractor&#8217;s Other Running Bills</h2>
+        <p>The Supreme Court quashes a department&#8217;s attempt to recover a disputed overpayment from a contractor&#8217;s other running bills, holding an unadjudicated claim is not a debt presently due and the cross-recovery clause did not apply.</p>
+        <p class="post-cite">2026 INSC 1072 &middot; Justices P.S. Narasimha &amp; Alok Aradhe &middot; Art. 226 &middot; Cl. 53.1(ii) GCC</p>
+      </a>
+      <a class="post-card" href="/blog/146-sanjay-badaya-v-state-of-rajasthan-pre-trial-incarceration-not-punitive-bail-economic-offence">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">11 October 2026</span>
+        </div>
+        <h2>Sanjay Badaya v. State of Rajasthan: Supreme Court Says Pre-Trial Incarceration Cannot Masquerade as Punitive Detention, Grants Bail in a ₹979 Crore Tender-Fraud Case</h2>
+        <p>The Supreme Court grants bail to two accused in the ₹979 crore Jal Jeevan Mission tender-forgery case, holding that custody before a distant trial cannot become punishment even in a serious economic offence.</p>
+        <p class="post-cite">2026 INSC 1065 &middot; Justices Dipankar Datta &amp; Sheel Nagu &middot; Art. 21 &middot; PC Act / IPC ss. 409, 467, 468, 471, 120-B</p>
+      </a>
+      <a class="post-card" href="/blog/145-morrison-loyal-v-state-of-punjab-successive-anticipatory-bail-forum-shopping-phhc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">11 October 2026</span>
+        </div>
+        <h2>Morrison Loyal v. State of Punjab: P&amp;H High Court Says a Second Anticipatory Bail Plea Without a Substantial Change in Circumstances Is Forum Shopping</h2>
+        <p>Refused anticipatory bail on 1 October, a man returned with a second plea saying he had since shared his phone password. The High Court holds that failing to rebut the IO earlier is no fresh circumstance and dismisses the petition.</p>
+        <p class="post-cite">CRM-M-57958-2026 &middot; Justice Sumeet Goel &middot; S. 482 BNSS &middot; S. 356(2) BNS / IT Act</p>
+      </a>
+      <a class="post-card" href="/blog/144-abhishek-v-state-of-rajasthan-section-307-ipc-non-vital-injury-charge-framing-section-216-crpc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">11 October 2026</span>
+        </div>
+        <h2>Abhishek v. State of Rajasthan: Supreme Court Says Injuries to Non-Vital Body Parts Cannot, By Themselves, Defeat a Section 307 IPC Attempt-to-Murder Charge</h2>
+        <p>After a tractor-and-axe attack in a Rajasthan field, the High Court cut the attempt-to-murder charge because the wounds were on the arms. The Supreme Court restores it: intention and knowledge matter, and Section 216 CrPC covers any later correction.</p>
+        <p class="post-cite">2026 INSC 1093 &middot; Justices Aravind Kumar &amp; Vipul M. Pancholi &middot; S. 307 IPC / S. 109 BNS &middot; S. 216 CrPC</p>
+      </a>
+      <a class="post-card" href="/blog/143-ramkrushna-dongardive-v-state-of-maharashtra-criminal-breach-of-trust-entrustment-section-409-ipc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">11 October 2026</span>
+        </div>
+        <h2>Ramkrushna Prahllad Dongardive v. State of Maharashtra: Supreme Court Says No Entrustment, No Criminal Breach of Trust, and Restores a Cashier&#8217;s Acquittal After 33 Years</h2>
+        <p>A telephone-department cashier was convicted on appeal over an alleged &#8377;8.7 lakh shortfall. The Supreme Court restores his acquittal: the department never produced the cashbook and registers, so entrustment was not proved.</p>
+        <p class="post-cite">2026 INSC 1099 &middot; Justices Ujjal Bhuyan &amp; Atul S. Chandurkar &middot; S. 409 IPC / S. 316(5) BNS</p>
+      </a>
+      <a class="post-card" href="/blog/142-jaspreet-singh-v-state-of-punjab-attempt-to-suicide-section-115-mental-healthcare-act-fir-quashed">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">9 October 2026</span>
+        </div>
+        <h2>Jaspreet Singh v. State of Punjab: P&amp;H High Court Quashes an Attempt-to-Suicide FIR, Says Section 115 of the Mental Healthcare Act Bars Prosecution and Arms Act Charges Need Specifics</h2>
+        <p>A man who shot himself with a co-accused's licensed revolver was booked under Sections 309 and 109 IPC and the Arms Act. The High Court holds the Section 115 stress presumption unrebutted and finds no specific Arms Act breach pleaded.</p>
+        <p class="post-cite">CRM-M-5128-2025 &middot; Justice Neerja K. Kalson &middot; S. 309 IPC / S. 115 Mental Healthcare Act &middot; S. 528 BNSS</p>
+      </a>
+      <a class="post-card" href="/blog/141-shubham-equipment-v-rothwell-water-section-11-mother-agreement-overlap-arbitration">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">9 October 2026</span>
+        </div>
+        <h2>Shubham Equipment v. Rothwell Water Company: Supreme Court Says Overlap With a &ldquo;Mother Agreement&rdquo; Cannot Block a Section 11 Reference at the Threshold</h2>
+        <p>Three layered contracts, one Seoul clause and two Mumbai clauses. The Court holds that overlap between them is for the arbitrator, appoints a former Bombay High Court Chief Justice, and leaves the non-signatory question open.</p>
+        <p class="post-cite">2026 INSC 1098 &middot; CJI Surya Kant, Justices Bagchi &amp; Mohana &middot; S. 11 Arbitration &amp; Conciliation Act, 1996</p>
+      </a>
+      <a class="post-card" href="/blog/140-state-of-himachal-pradesh-v-anchla-acquittal-dna-presence-not-guilt-circumstantial-evidence">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">9 October 2026</span>
+        </div>
+        <h2>State of Himachal Pradesh v. Anchla: Investigating Officer Must Collect Evidence, Not Create It, Says Supreme Court as It Upholds a Double-Murder Acquittal</h2>
+        <p>A DNA match placed the accused in the room at some point, not on the day of the killings. With planted-looking witnesses and missing tower-location data, the Court holds the chain of circumstances incomplete and refuses to disturb the acquittal.</p>
+        <p class="post-cite">2026 INSC 1074 &middot; Justices Manoj Misra &amp; Vijay Bishnoi &middot; S. 302 IPC / S. 103 BNS &middot; Circumstantial evidence</p>
+      </a>
+      <a class="post-card" href="/blog/139-sainaba-v-state-of-kerala-section-138-notice-received-by-mother-valid-service">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">9 October 2026</span>
+        </div>
+        <h2>Sainaba v. State of Kerala: Supreme Court Holds a Cheque Bounce Notice Received by the Drawer&#8217;s Mother Is Valid Service Under Section 138</h2>
+        <p>The Kerala High Court acquitted a drawer because his mother, not he, signed for the demand notice. The Supreme Court restores the conviction, holds the notice was validly &#8220;given&#8221; at the correct address, and overrules a Kerala Division Bench view as per incuriam.</p>
+        <p class="post-cite">2026 INSC 1069 &middot; Justices Ahsanuddin Amanullah &amp; Manmohan &middot; S. 138 NI Act &middot; S. 27 General Clauses Act</p>
+      </a>
+      <a class="post-card" href="/blog/138-s-v-state-of-odisha-article-142-divorce-35-lakh-alimony-18-cases-quashed">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">7 October 2026</span>
+        </div>
+        <h2>S v. State of Odisha: Supreme Court Uses Article 142 to Dissolve a &#8220;Dead End&#8221; Marriage, Fixes &#8377;35 Lakh Permanent Alimony and Quashes 18 Cross-Cases</h2>
+        <p>Married in 2016, apart since 2022, and tangled in 18 civil and criminal cases across four cities. After a successful Supreme Court mediation, the Court dissolves the marriage, records &#8377;35 lakh alimony and ends every pending proceeding.</p>
+        <p class="post-cite">2026 INSC 1060 &middot; Justices B.V. Nagarathna &amp; R. Mahadevan &middot; Art. 142 &middot; S. 13B Hindu Marriage Act, 1955</p>
+      </a>
+      <a class="post-card" href="/blog/137-mulla-afroz-v-union-of-india-nsa-detention-police-confession-bail-circumvention">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">7 October 2026</span>
+        </div>
+        <h2>Mulla Afroz v. Union of India: Supreme Court Says a Police Confession Alone Cannot Justify Preventive Detention Under the NSA, Imposes &#8377;10 Lakh Costs on Uttar Pradesh</h2>
+        <p>Detained under the NSA after getting bail, on the strength of a confession he said was extracted by torture. The Supreme Court quashes the order and holds that evidence too tainted for trial cannot take away liberty.</p>
+        <p class="post-cite">2026 INSC 1067 &middot; Justices Dipankar Datta &amp; Sheel Nagu &middot; S. 3(2) NSA, 1980 &middot; S. 23 BSA, 2023</p>
+      </a>
+      <a class="post-card" href="/blog/135-surinder-ahuja-v-state-of-punjab-land-acquisition-severance-compensation-fazilka">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">2 October 2026</span>
+        </div>
+        <h2>Surinder Ahuja v. State of Punjab: Supreme Court Restores &#8377;5 Lakh Per Acre and 50% Severance Compensation for Fazilka Farmers, Rejects High Court&#8217;s &#8220;Radial&#8221; Pricing Model</h2>
+        <p>A drain cut through six Fazilka villages and left farmers with unusable fragments. The Supreme Court rejects distance-based grading of land value, holds that severance is assessed on the land left behind, and confirms the limits of pleadings on trees and solatium.</p>
+        <p class="post-cite">2026 INSC 1068 &middot; Justices Dipankar Datta &amp; Sheel Nagu &middot; S. 23(1) Land Acquisition Act, 1894 &middot; RFCTLARR Act, 2013</p>
+      </a>
+      <a class="post-card" href="/blog/136-rampal-v-state-of-haryana-section-528-bnss-not-second-revision-phhc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">2 October 2026</span>
+        </div>
+        <h2>Rampal v. State of Haryana: P&amp;H High Court Says a Section 528 BNSS Petition Cannot Be a &#8220;Disguised Second Revision&#8221; Against a Sessions Court Order in a Land-Possession Dispute</h2>
+        <p>After losing in revision before the Sessions Court over 514 kanals in Kaithal, the petitioners came to the High Court under Section 528 BNSS. The Court holds the inherent power is not a second revision and demands an egregious failure of justice or a glaring jurisdictional defect.</p>
+        <p class="post-cite">CRM-M-56291-2024 &middot; Justice Sumeet Goel &middot; S. 528 BNSS, 2023 &middot; S. 482 CrPC</p>
+      </a>
+      <a class="post-card" href="/blog/134-paramjit-singh-bedi-v-state-of-punjab-prosecutrix-statement-part-acceptance-rape-acquittal">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">1 October 2026</span>
+        </div>
+        <h2>Paramjit Singh Bedi v. State of Punjab: Supreme Court Says a Prosecutrix&#8217;s Statement Cannot Be Accepted in Part and Rejected in Part, Acquits Accused of Rape After 17 Years</h2>
+        <p>A trial court disbelieved a girl on abduction because she travelled willingly, yet believed her on rape. The Supreme Court holds that evidence cannot be split that way, and that voluntary travel, contradictions and no injuries cannot support a conviction on surmise.</p>
+        <p class="post-cite">2026 INSC 1054 &middot; Justices Ujjal Bhuyan &amp; Atul S. Chandurkar &middot; S. 376 IPC &middot; S. 64 BNS, 2023</p>
+      </a>
+      <a class="post-card" href="/blog/133-naval-kishore-v-state-of-punjab-life-imprisonment-without-remission-sessions-court">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">1 October 2026</span>
+        </div>
+        <h2>Naval Kishore &amp; Anr. v. State of Punjab: Supreme Court Says a Sessions Court Cannot Order a Murder Convict to Stay in Prison for Life, Fixes 25 Years Without Remission</h2>
+        <p>A Ludhiana trial court directed three murder convicts to remain in prison for the rest of their lives, and the High Court let it stand. The Supreme Court explains why only Constitutional Courts can bar remission, and substitutes a 25-year term.</p>
+        <p class="post-cite">2026 INSC 1048 &middot; Justices Aravind Kumar &amp; Vipul M. Pancholi &middot; S. 302/34 IPC &middot; Ss. 103(1), 3(5), 473&ndash;477 BNSS/BNS, 2023</p>
+      </a>
+      <a class="post-card" href="/blog/132-jaskaran-jeet-singh-deol-v-state-of-punjab-re-arrest-article-22-judicial-approval">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">29 September 2026</span>
+        </div>
+        <h2>Jaskaran Jeet Singh Deol v. State of Punjab: Supreme Court Says Police Cannot Re-Arrest After an Article 22 Breach Without a Magistrate&#8217;s Prior Approval</h2>
+        <p>Arrested without written grounds and produced after 24 hours, a POCSO accused was freed by the Magistrate. Can the police simply arrest him again? The Supreme Court lays down a judicial-approval procedure, a one-week timeline and mandatory accountability for the erring officer.</p>
+        <p class="post-cite">2026 INSC 1022 &middot; Justices Ujjal Bhuyan &amp; Atul S. Chandurkar &middot; Art. 22(1)-(2) &middot; Ss. 47, 58 BNSS, 2023</p>
+      </a>
+      <a class="post-card" href="/blog/131-subhas-chandra-sarkar-v-state-of-west-bengal-section-413-bnss-victim-appeal">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">29 September 2026</span>
+        </div>
+        <h2>Subhas Chandra Sarkar v. State of West Bengal: Supreme Court Says a Victim&#8217;s Appeal Against a Magistrate&#8217;s Acquittal Goes to the Sessions Court, Not the High Court</h2>
+        <p>A father whose son died in hospital appealed a Magistrate&#8217;s acquittal of the doctor and nurse straight to the High Court. Why the Supreme Court says the proviso to Section 413 BNSS, read with Section 415, sends such appeals to the Sessions Court.</p>
+        <p class="post-cite">2026 INSC 1052 &middot; Justices J.B. Pardiwala &amp; K. Vinod Chandran &middot; Ss. 413, 415 BNSS, 2023 &middot; S. 304A IPC</p>
+      </a>
+      <a class="post-card" href="/blog/130-new-india-assurance-v-hemkund-duplex-fire-insurance-surveyor-report">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">28 September 2026</span>
+        </div>
+        <h2>New India Assurance Co. Ltd. v. Hemkund Duplex and Board Pvt. Ltd.: Supreme Court Says a Consumer Forum Cannot Brush Aside a Surveyor's Report to Award a Fire Insurance Claim</h2>
+        <p>A paper-board manufacturer claims &#8377;7.31 crore after a warehouse fire; a surveyor finds inflated stock and a fifty-minute delay in calling the fire brigade. Why the Supreme Court restored the insurer's repudiation and set aside the NCDRC's award.</p>
+        <p class="post-cite">2026 INSC 1023 &middot; Justices Sanjay Kumar &amp; Sanjeev Sachdeva &middot; Consumer Protection Act, 2019 &middot; S. 39, BSA, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/129-debarati-chakraborty-v-suman-bhunia-pocso-custody-uk-relocation">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">28 September 2026</span>
+        </div>
+        <h2>Debarati Bhunia Chakraborty v. Suman Sankar Bhunia: Supreme Court Says a Parent Facing POCSO Prosecution Cannot Get Custody, Clears the Way for the Children to Move to the UK</h2>
+        <p>A son's disclosure to a NIMHANS psychiatrist triggers a POCSO case against his father mid-custody-battle. Why the Supreme Court expunged the Delhi High Court's doubts about the allegations, and let the mother take both children abroad.</p>
+        <p class="post-cite">2026 INSC 1043 &middot; Justices Vikram Nath &amp; Sandeep Mehta &middot; Guardians and Wards Act, 1890 &middot; POCSO Act, 2012</p>
+      </a>
+
+
+      <a class="post-card" href="/blog/128-permanent-alimony-section-25-hindu-marriage-act">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">27 September 2026</span>
+        </div>
+        <h2>Permanent Alimony Under Section 25 of the Hindu Marriage Act: How Courts Decide Quantum and Duration</h2>
+        <p>What counts as "just" alimony once a Hindu Marriage Act decree is passed &mdash; the factors courts weigh beyond a bare salary slip, why Rajnesh v. Neha now requires a sworn asset disclosure from both spouses, and when an order can later be revised or cancelled.</p>
+        <p class="post-cite">Kalyan Dey Chowdhury v. Rita Dey Chowdhury (2017) &middot; Rajnesh v. Neha, (2021) 2 SCC 324 &middot; S. 25, Hindu Marriage Act, 1955</p>
+      </a>
+
+      <a class="post-card" href="/blog/127-john-mathew-v-santha-paul-order-14-rule-2-cpc-preliminary-issue">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">27 September 2026</span>
+        </div>
+        <h2>John Mathew v. Santha Paul: Supreme Court Says a Preliminary Issue Cannot Be Carved Out Once Composite Trial Has Begun</h2>
+        <p>A limitation plea raised in 2018, on a suit whose issues were framed back in 2015 and whose evidence was already underway &mdash; the Supreme Court explains exactly when Order XIV Rule 2(2) CPC lets a court sever an issue for prior trial, and when that window has already closed.</p>
+        <p class="post-cite">2026 INSC 1020 &middot; Justices K.V. Viswanathan &amp; Arun Palli &middot; O. XIV R. 2, CPC, 1908 &middot; Arts. 59 &amp; 65, Limitation Act, 1963</p>
+      </a>
+
+      <a class="post-card" href="/blog/125-kuldeep-goyal-v-union-of-india-gst-arrest-article-21">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">26 September 2026</span>
+        </div>
+        <h2>Kuldeep Goyal v. Union of India: P&amp;H High Court Calls a GST Arrest Timed Around a Court Hearing a "Brazen Act of Highhandedness"</h2>
+        <p>A Ludhiana trader appears before GST authorities exactly as a recorded court undertaking promised &mdash; and is arrested hours later on a summons whose own digital timestamp couldn't have existed when it was issued. The High Court calls it manipulation, frees him, and hauls the officers in personally.</p>
+        <p class="post-cite">CWP-31964-2026 (O&amp;M) &middot; Chief Justice Ashwani Kumar Mishra &amp; Justice Rohit Kapoor &middot; Art. 21 &middot; Ss. 69 &amp; 70, CGST Act, 2017</p>
+      </a>
+
+      <a class="post-card" href="/blog/126-sukhabhai-makwana-v-union-of-india-railway-ticket-compensation">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">26 September 2026</span>
+        </div>
+        <h2>Sukhabhai Nanjibhai Makwana v. Union of India: Supreme Court Says a Missing Train Ticket Can't Defeat a Railway Accident Compensation Claim</h2>
+        <p>A young man falls from a running train and dies weeks later in hospital; the Railways says his missing ticket proves he wasn't a genuine passenger. The Supreme Court disagrees, restores the compensation, and explains exactly who had to prove what.</p>
+        <p class="post-cite">2026 INSC 1056 &middot; Justices Ujjal Bhuyan &amp; Atul S. Chandurkar &middot; Ss. 123(c)(2) &amp; 124-A, Railways Act, 1989</p>
+      </a>
+
+
+      <a class="post-card" href="/blog/124-state-of-karnataka-v-palecanda-ponnappa-illegal-arrest-compensation">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">25 September 2026</span>
+        </div>
+        <h2>State of Karnataka v. Palecanda Ponnappa @ Vishal: Supreme Court Refuses to Disturb ₹5 Lakh Compensation for an Illegal Arrest</h2>
+        <p>A Kodagu homestay owner was arrested for offences that turned out to be non-cognizable, held nearly eighteen hours before being produced before a magistrate &mdash; why the Supreme Court let a ₹5 lakh Article 21 compensation award stand, even while the underlying investigation continues.</p>
+        <p class="post-cite">SLP (Crl) No. 16734/2026 &middot; Art. 21, Constitution of India &middot; S. 35, BNSS, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/123-r-v-e-supreme-court-pocso-safeguards-custody-disputes">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">25 September 2026</span>
+        </div>
+        <h2>R v. E &amp; Anr.: Supreme Court Frames Nationwide Safeguards Against POCSO Misuse in Custody Battles</h2>
+        <p>A POCSO FIR surfaced the moment a father won custody of his daughter &mdash; why the Supreme Court quashed it after a CBI probe found no trauma indicators, and the safeguards it laid down against arrest and prosecution on child-abuse allegations arising mid-custody-fight.</p>
+        <p class="post-cite">2026 INSC 1049 &middot; S. 10, POCSO Act, 2012 &middot; S. 35, BNSS, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/122-ganapati-v-prabhakar-section-14-hindu-succession-act-widow-absolute-owner">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">24 September 2026</span>
+        </div>
+        <h2>Ganapati (Dead) by His LRs v. Prabhakar &amp; Ors.: Supreme Court Says a Hindu Widow's Limited Estate Turns Absolute Under Section 14(1), Partition or No Partition</h2>
+        <p>A widow whose husband died in 1949, decades before the Hindu Succession Act existed, willed the family property to her daughter without ever partitioning it &mdash; why the Supreme Court held that possession, not a registered partition deed, is what converts a widow's limited estate into full ownership under Section 14(1).</p>
+        <p class="post-cite">2026 INSC 1033 &middot; S. 14(1) &amp; 14(2), Hindu Succession Act, 1956 &middot; S. 3(2), Hindu Women's Rights to Property Act, 1937</p>
+      </a>
+
+      <a class="post-card" href="/blog/121-mihir-bajoria-v-vidushi-bajoria-anti-suit-injunction-nri-divorce">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">24 September 2026</span>
+        </div>
+        <h2>Mihir Prakash Bajoria v. Vidushi Jain Bajoria: Supreme Court Says an Anti-Suit Injunction Can't Rest on a Guess That a UK Divorce Decree Will Be Unenforceable</h2>
+        <p>A husband raced to an Indian family court the moment his wife filed for divorce in London, and won an ex-parte order stopping her UK case &mdash; why the Supreme Court refused to let that injunction stand, and what it means for anti-suit strategy in NRI matrimonial disputes.</p>
+        <p class="post-cite">2026 INSC 1034 &middot; S. 13, CPC, 1908 &middot; Doctrine of anti-suit injunction &amp; forum non conveniens</p>
+      </a>
+
+      <a class="post-card" href="/blog/120-daughter-coparcenary-rights-ancestral-property-section-6-hsa">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">23 September 2026</span>
+        </div>
+        <h2>Daughter's Right in Ancestral Property: How Section 6 of the Hindu Succession Act Works After Vineeta Sharma</h2>
+        <p>A daughter is a coparcener from birth, whether or not her father was alive in 2005 &mdash; what Vineeta Sharma settled, why only registered or decreed partitions before 20 December 2004 are protected, how agricultural land is covered, and why the first question in any Haryana partition claim is whether the land is really coparcenary at all.</p>
+        <p class="post-cite">(2020) 9 SCC 1 &middot; S. 6, Hindu Succession Act, 1956 (as amended 2005) &middot; S. 17, Registration Act, 1908 &middot; Art. 110, Limitation Act, 1963</p>
+      </a>
+
+      <a class="post-card" href="/blog/119-jaswinder-singh-v-state-of-punjab-bribe-demand-proof-pc-act">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">23 September 2026</span>
+        </div>
+        <h2>Jaswinder Singh v. State of Punjab: Supreme Court Clears a Patwari Because No One Saw Him Demand or Take the Bribe</h2>
+        <p>The shadow witness stepped out, the official witness saw nothing, and the notes were found in either a shirt or a trouser pocket &mdash; why the Supreme Court held that recovering phenolphthalein-coated notes, without reliable proof of demand and acceptance, cannot sustain a PC Act conviction in a mutation-bribe trap case.</p>
+        <p class="post-cite">2026 INSC 1031 &middot; Ss. 7 &amp; 13(2), Prevention of Corruption Act, 1988 &middot; Neeraj Dutta (2023) 4 SCC 731</p>
+      </a>
+
+      <a class="post-card" href="/blog/118-stridhan-wife-property-rights-india">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">22 September 2026</span>
+        </div>
+        <h2>Stridhan: What Counts as a Wife's Absolute Property, and How to Recover It</h2>
+        <p>Jewellery handed over "for safekeeping" at a wedding doesn't become the husband's property just because he held on to it &mdash; why stridhan stays a wife's absolute property throughout her marriage, how Pratibha Rani and Rashmi Kumar make its wrongful retention a criminal breach of trust, and why Krishna Bhattacharjee means the passage of time is rarely a winning defence.</p>
+        <p class="post-cite">AIR 1985 SC 628 &middot; (1997) 2 SCC 397 &middot; (2016) 2 SCC 705 &middot; S. 316, BNS, 2023 &middot; Ss. 12, 18 &amp; 19, Domestic Violence Act, 2005</p>
+      </a>
+
+      <a class="post-card" href="/blog/117-noida-v-rajveer-singh-section-28a-land-acquisition-limitation">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">22 September 2026</span>
+        </div>
+        <h2>NOIDA &amp; Anr. v. Rajveer Singh &amp; Ors.: Supreme Court Settles When the Section 28A Limitation Clock Actually Starts</h2>
+        <p>Forty-nine years after a 1977 land acquisition award, a family's claim for higher compensation fails because they tracked the wrong appeal &mdash; the Supreme Court holds the three-month Section 28A clock runs from the first enhancement on their notification, not from a later order that merely followed it, and disapproves a 2026 ruling that said otherwise.</p>
+        <p class="post-cite">Civil Appeal arising out of SLP (C) No. 18801 of 2025 &middot; Justices J.B. Pardiwala &amp; K. Vinod Chandran &middot; S. 28A, Land Acquisition Act, 1894</p>
+      </a>
+
+      <a class="post-card" href="/blog/116-ongc-v-suryakand-lad-principal-employer-gratuity-contractual-workmen">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">21 September 2026</span>
+        </div>
+        <h2>ONGC v. Suryakand D. Lad &amp; Ors.: Supreme Court Says a Principal Employer With No Direct Hiring Link Cannot Be Made to Pay a Contract Worker's Gratuity</h2>
+        <p>ONGC never hired these workers directly &mdash; a contractor did, under a job-work arrangement its own contract said created no employment relationship at all. Yet a Controlling Authority held ONGC liable for their gratuity, and the Bombay High Court agreed. The Supreme Court reverses course, holding that the Controlling Authority never had jurisdiction to decide who was liable in the first place &mdash; only to compute what an established employee is owed.</p>
+        <p class="post-cite">2026 LiveLaw (SC) 961 &middot; Justices Ahsanuddin Amanullah &amp; Manmohan &middot; S. 4, Payment of Gratuity Act, 1972</p>
+      </a>
+
+      <a class="post-card" href="/blog/115-sandeep-kumar-v-pankaj-nain-arrest-safeguards-paper-compliance-rejected">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">21 September 2026</span>
+        </div>
+        <h2>Sandeep Kumar v. Pankaj Nain, IPS &amp; Ors.: P&amp;H High Court Calls Arrest-Safeguard Affidavits a "Farce Exercise," Demands Actual Police Station Records</h2>
+        <p>Ordered to prove how they actually comply with Section 41-A arrest-notice safeguards, Punjab, Haryana and Chandigarh respond by re-filing the same SOPs already on record &mdash; one Chief Secretary's affidavit arrives with annexures too illegible to read. The High Court calls it a farce exercise dressed up as compliance, and orders three police stations to produce their actual notice booklets, registers and case files.</p>
+        <p class="post-cite">Reported by LiveLaw &amp; The Tribune, 18&ndash;21 September 2026 &middot; Justice Sudeepti Sharma &middot; S. 41-A, CrPC (S. 35(3), BNSS, 2023)</p>
+      </a>
+
+      <a class="post-card" href="/blog/114-sobaran-singh-v-gordhan-singh-specific-performance-decree-refund">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">20 September 2026</span>
+        </div>
+        <h2>Sobaran Singh v. Gordhan Singh: Supreme Court Says a Completed Specific Performance Sale Can't Be Undone by "Settling Equities" Decades Later</h2>
+        <p>A 1975 agreement for five bighas near Agra, a 1979 decree, a sale executed through the court that same year, and a buyer in unbroken possession ever since &mdash; the Allahabad High Court tried to "settle equities" by ordering a &#8377;15 lakh refund instead of restoring the sale. The Supreme Court reverses course, holding a completed decree-driven transaction cannot be undone by substituting a bigger cheque merely because decades have passed.</p>
+        <p class="post-cite">2026 LiveLaw (SC) 962 &middot; Justices J.B. Pardiwala &amp; K. Vinod Chandran &middot; S. 20, Specific Relief Act, 1963 &middot; S. 100, CPC, 1908</p>
+      </a>
+
+      <a class="post-card" href="/blog/113-ford-india-v-yogesh-jain-airbag-defect-consumer-protection-act">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">20 September 2026</span>
+        </div>
+        <h2>Ford India v. Yogesh Jain: P&amp;H High Court Says Airbag Failure Can Prove a Manufacturing Defect Without a Lab Test</h2>
+        <p>A Ford EcoSport tumbles off the Pathankot&ndash;Amritsar road, four of its six airbags fail to deploy, and three consumer fora side with the injured driver &mdash; Ford India insists none of it counts without a laboratory test. The High Court disagrees, invoking res ipsa loquitur to hold that a patent safety failure can speak for itself, and dismisses the manufacturer's writ petition against the refund order.</p>
+        <p class="post-cite">Reported by LiveLaw, 18 September 2026 &middot; Justices Suvir Sehgal &amp; Deepinder Singh Nalwa &middot; S. 13(1)(c), Consumer Protection Act, 1986 &middot; Art. 226, Constitution of India</p>
+      </a>
+
+      <a class="post-card" href="/blog/112-void-voidable-marriage-section-11-12-hindu-marriage-act">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">17 September 2026</span>
+        </div>
+        <h2>Void and Voidable Marriages Under the Hindu Marriage Act: What Sections 11 and 12 Actually Do</h2>
+        <p>Not every matrimonial dispute is a divorce case &mdash; some are about whether the marriage existed in law at all. Why a bigamous or prohibited-degree marriage is void from day one under Section 11 while a marriage induced by fraud, force or concealed impotence stays valid until annulled under Section 12, and why missing the one-year limitation clock on a voidable marriage can be fatal to the claim.</p>
+        <p class="post-cite">1988 AIR 644 &middot; (1988) 1 SCC 530 &middot; Ss. 5, 11, 12 &amp; 16, Hindu Marriage Act, 1955</p>
+      </a>
+
+      <a class="post-card" href="/blog/111-hari-dutta-sharma-v-state-of-up-forcible-vehicle-repossession-rbi-guidelines">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">17 September 2026</span>
+        </div>
+        <h2>Hari Dutta Sharma v. State of U.P.: Supreme Court Says a Financier Can't Repossess a Hypothecated Vehicle by Force or Without Notice</h2>
+        <p>A truck driver's livelihood vanishes at 1 a.m. when four unidentified men break his steering lock and drive it away &mdash; only for him to learn, after filing a theft complaint, that it was his own financier all along. The Supreme Court holds that self-help repossession without notice, a signed memorandum, or a legally valid contractual clause is indistinguishable from the "goondaism" it condemned two decades ago, awards &#8377;10 lakh compensation, and directs the RBI to actually enforce guidelines that had existed only on paper.</p>
+        <p class="post-cite">2026 INSC 998 &middot; 2026 LiveLaw (SC) 942 &middot; Justices P.S. Narasimha &amp; Alok Aradhe &middot; S. 35A, Banking Regulation Act, 1949 &middot; Arts. 14 &amp; 21, Constitution of India</p>
+      </a>
+
+      <a class="post-card" href="/blog/110-divij-mercantiles-v-ashoka-hawai-shoes-commercial-dispute-order-7-rule-11-bengal-money-lenders-act">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">16 September 2026</span>
+        </div>
+        <h2>Divij Mercantiles v. Ashoka Hawai and Shoes: Calcutta High Court Refuses to Reject a Loan-Recovery Plaint at the Threshold, Even With a Money-Lenders Act Objection Pending</h2>
+        <p>A lender sues to recover a Rs. 65 lakh advance backed only by bank transfers and a ledger, and the borrower asks for the plaint to be thrown out as neither "commercial" nor maintainable without a money-lending licence &mdash; the High Court holds both objections need a full trial to resolve, not a summary rejection at the threshold.</p>
+        <p class="post-cite">CS-COM/354/2024 &middot; Justice Aniruddha Roy, Calcutta High Court &middot; Ss. 2(c) &amp; 2(f), Commercial Courts Act, 2015 &middot; S. 13, Bengal Money-Lenders Act, 1940 &middot; O. VII R. 11, CPC</p>
+      </a>
+
+      <a class="post-card" href="/blog/109-akbar-khan-v-state-of-punjab-muslim-personal-law-marriage-after-puberty">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">16 September 2026</span>
+        </div>
+        <h2>Akbar Khan v. State of Punjab: P&amp;H High Court Says a Muslim Couple's Marriage After Puberty Cannot Be Undone by a Family's Disapproval</h2>
+        <p>A 26-year-old man and a 17-year-old woman marry by Nikah against her family's wishes, then wait in vain for the police to act on their plea for protection &mdash; the High Court holds that under Muslim Personal Law, a person who has attained puberty is free to marry of their own choosing, and orders Ludhiana's police to finally decide their representation.</p>
+        <p class="post-cite">Reported by LiveLaw, 15 September 2026 &middot; Justice Vikram Aggarwal &middot; Art. 195, Mulla's Principles of Mohammedan Law &middot; Art. 21, Constitution of India</p>
+      </a>
+
+      <a class="post-card" href="/blog/108-k-rashik-v-national-insurance-company-territorial-jurisdiction-mact-section-166">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">16 September 2026</span>
+        </div>
+        <h2>K Rashik v. National Insurance Co. Ltd.: Supreme Court Says an Insurer's Business Address Alone Cannot Fix a MACT's Territorial Jurisdiction</h2>
+        <p>A claimant tries to anchor his Chennai compensation claim to nothing more than the insurer's local branch office &mdash; the Supreme Court holds Section 166(2) deliberately omits a defendant's place of business from the menu of valid forums, and sends the case to the Tribunal actually connected to the claimant.</p>
+        <p class="post-cite">2026 INSC 996 &middot; Justices Ujjal Bhuyan &amp; Atul S. Chandurkar &middot; S. 166(2), Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/107-indian-kayaking-canoeing-association-v-ut-jk-administrative-discretion-article-14">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">15 September 2026</span>
+        </div>
+        <h2>Indian Kayaking &amp; Canoeing Association v. UT of J&amp;K: Supreme Court Says a Government's "Discretion" to Grant Permission Is Still Answerable to Article 14</h2>
+        <p>A Physical Education Teacher selected to coach India's national kayaking team watches her World Cup assignment lapse while the J&amp;K Government sits on her relieving order, then rejects it more than a month after the event is over &mdash; the Supreme Court holds that administrative discretion is never beyond Article 14 review, and that unreasonable delay causing an irreversible loss of opportunity is its own independent ground for relief.</p>
+        <p class="post-cite">2026 INSC 981 &middot; Justices Aravind Kumar &amp; Vipul M. Pancholi &middot; Art. 14, Constitution of India</p>
+      </a>
+
+      <a class="post-card" href="/blog/106-kunal-kalyani-v-state-of-gujarat-section-69-bns-false-promise-marriage">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">15 September 2026</span>
+        </div>
+        <h2>Kunal Rameshbhai Kalyani v. State of Gujarat: Supreme Court Says a Mother's Objection to a Marriage Doesn't Turn a Genuine Promise Into Section 69 BNS Deceit</h2>
+        <p>A relationship that began on a dating platform, a promise to marry made at their very first meeting, and a mother who later refused to accept the match &mdash; the Supreme Court quashes the Section 69 BNS FIR that followed, holding the decisive question is always the promisor's intention at the moment the promise was made, not whether the marriage eventually happened.</p>
+        <p class="post-cite">2026 SCC OnLine SC 1818 &middot; 2026 LiveLaw (SC) 925 &middot; Justices J.B. Pardiwala &amp; K. Vinod Chandran &middot; S. 69, BNS, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/105-honey-trap-rafale-jet-photos-official-secrets-act-bail-denied-phhc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">14 September 2026</span>
+        </div>
+        <h2>Being "Honey Trapped" Is No Excuse: P&amp;H High Court Denies Bail Over Rafale Jet Photos Sent to a Pakistan-Linked Contact</h2>
+        <p>An Ambala Cantt supervisor with access to a Rafale-equipped Air Force Station shares photographs of the station and its jets with a Pakistan-linked contact he met online, then claims he was the real victim of a honey trap &mdash; the High Court holds that being deceived into a relationship is no licence for what he then chose to transmit, and refuses bail despite completed investigation and nine months in custody.</p>
+        <p class="post-cite">2026 LL (PH) 326 &middot; Justice Vikram Aggarwal &middot; Ss. 3, 4, 5 &amp; 13, Official Secrets Act, 1923 &middot; S. 152, BNS, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/104-bhag-singh-v-basant-kaur-adverse-possession-hostile-animus">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">14 September 2026</span>
+        </div>
+        <h2>Bhag Singh v. Basant Kaur: Supreme Court Says a Dera's Decades of Cultivation Proves Possession, Not Ownership</h2>
+        <p>A Dera claims a slice of Muktsar farmland was both dedicated to it for Dharam-Arth and separately won by decades of its Mahants' cultivation &mdash; the Supreme Court holds the two theories cancel each other out, that a Jamabandi entry proves who was in possession and nothing more, and that hostile animus toward the true owner must be pleaded and dated, not merely assumed from the passage of time.</p>
+        <p class="post-cite">2026 INSC 983 &middot; Justices Prashant Kumar Mishra &amp; Shree Chandrashekhar &middot; S. 100, CPC, 1908</p>
+      </a>
+
+      <a class="post-card" href="/blog/103-poosa-sri-krishna-v-gattu-kishan-rao-in-pari-delicto-order-7-rule-11-cpc">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">12 September 2026</span>
+        </div>
+        <h2>Poosa Sri Krishna &amp; Ors. v. Gattu Kishan Rao &amp; Anr.: Supreme Court Says a Plaint That Reveals Its Own Illegal Purpose Must Be Thrown Out at the Threshold</h2>
+        <p>A money-recovery suit reads like an ordinary loan-facilitation dispute until the plaint's own averments admit that part of the payment was meant for bank officials personally, and part was for exchanging demonetised notes &mdash; the Supreme Court applies the doctrine of in pari delicto, holding a plaint that discloses its own illegal purpose must be rejected under Order VII Rule 11(d) CPC before trial even begins.</p>
+        <p class="post-cite">Reported by LiveLaw, 11 September 2026 &middot; 2026 LiveLaw (SC) 928 &middot; Justices Ahsanuddin Amanullah &amp; Manmohan &middot; Order VII Rule 11(d), CPC, 1908 &middot; S. 23, Indian Contract Act, 1872</p>
+      </a>
+
+      <a class="post-card" href="/blog/102-prtc-v-daljeet-singh-outsourced-employees-master-servant-regularisation">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">12 September 2026</span>
+        </div>
+        <h2>PRTC v. Daljeet Singh &amp; Ors.: P&amp;H High Court Says Outsourced Bus Staff Can't Claim Regularisation Without a Documented Appointment</h2>
+        <p>Drivers and conductors deployed with PRTC for years through a private outsourcing agency sought regularisation by leaning on the Supreme Court's Jaggo ruling &mdash; the High Court sets aside their win, holding a master-servant relationship must be proved through documents like an actual appointment order, not inferred from long service or supervisory control, and that Jaggo doesn't help workers who were never directly recruited to begin with.</p>
+        <p class="post-cite">Reported by LiveLaw &amp; Rozana Spokesman, 10 September 2026 &middot; 2026 LL (PH) 325 &middot; Justices Harsimran Singh Sethi &amp; Minderjeet Yadav &middot; Punjab Outsourced Employees' Welfare Act, 2016</p>
+      </a>
+
+      <a class="post-card" href="/blog/101-sandeep-kumar-v-pankaj-nain-arrest-safeguards-section-41a-crpc-compliance">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">11 September 2026</span>
+        </div>
+        <h2>Sandeep Kumar v. Pankaj Nain, IPS &amp; Ors.: P&amp;H High Court Orders Punjab, Haryana &amp; Chandigarh to Explain How They Comply With Arrest-Notice Safeguards Under Section 41-A CrPC</h2>
+        <p>Four years after Satender Kumar Antil told every State to put a standing order in place for Section 41/41-A notices before arrest, the High Court decides it's time to check &mdash; and orders the DGPs and Chief Secretaries of Punjab, Haryana and Chandigarh to file affidavits, with the actual notice proformas attached, on how faithfully that mandate has actually been followed.</p>
+        <p class="post-cite">Reported by LiveLaw, 11 September 2026 &middot; Justice Sudeepti Sharma &middot; Ss. 41 &amp; 41-A, CrPC, 1973 (S. 35, BNSS, 2023) &middot; Satender Kumar Antil v. CBI, 2022 AIR SC 3386</p>
+      </a>
+
+      <a class="post-card" href="/blog/100-transfer-petition-matrimonial-cases-wife-convenience-phhc">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">10 September 2026</span>
+        </div>
+        <h2>P&amp;H High Court: A Husband's Offer to Pay Travel Costs Doesn't Automatically Defeat a Wife's Plea to Transfer a Matrimonial Case Closer to Home</h2>
+        <p>A husband offers to bear his wife's travel and stay expenses for every hearing rather than let his divorce petition be moved out of Hisar &mdash; the High Court holds that such an offer is only one factor among many, and transfers the case to Sonepat anyway, giving real weight to a wife with no independent income who is solely caring for the couple's minor child.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 322 &middot; Justice Harkesh Manuja &middot; S. 13, Hindu Marriage Act, 1955 &middot; S. 125, CrPC (S. 144, BNSS, 2023)</p>
+      </a>
+
+      <a class="post-card" href="/blog/99-sumitra-reddy-v-ranganadha-reddy-partnership-dissolution-market-value">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">10 September 2026</span>
+        </div>
+        <h2>V. Sumitra Reddy v. K. Ranganadha Reddy: Supreme Court Says a Dissolved Partnership's Land Must Be Valued at Today's Price, Not the 1983 Date of Dissolution</h2>
+        <p>A Hyderabad partnership dissolved in 1983 left its Begumpet land unliquidated for decades while its value climbed &mdash; the Supreme Court holds that an outgoing partner's share must track the price actually realised on sale, not a valuation frozen at the paper date of dissolution, and clears the way for a public auction at today's rates.</p>
+        <p class="post-cite">2026 LiveLaw (SC) 918 &middot; Justices Ujjal Bhuyan &amp; Vipul M. Pancholi &middot; Ss. 46 &amp; 48, Indian Partnership Act, 1932</p>
+      </a>
+
+      <a class="post-card" href="/blog/98-sheetal-rani-v-state-of-haryana-foreign-travel-ban-government-employees">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">10 September 2026</span>
+        </div>
+        <h2>Sheetal Rani v. State of Haryana: P&amp;H High Court Quashes Blanket Foreign Travel Ban on Government Employees as "Manifestly Arbitrary"</h2>
+        <p>A nursing officer barred from travelling to Australia for a professional exam under Haryana's blanket foreign-travel ban gets her passport back &mdash; the High Court calls the government's austerity justification a "sledgehammer to crack a nut," holding that a restriction on personal liberty applied mechanically to an entire class of employees fails the fairness and proportionality test under Articles 14 and 21.</p>
+        <p class="post-cite">Reported by The Tribune, 30 August 2026 &middot; 2026 LiveLaw (PH) 302 &middot; Justice Harpreet Singh Brar &middot; Arts. 14 &amp; 21, Constitution of India</p>
+      </a>
+
+      <a class="post-card" href="/blog/97-sameer-gaba-v-priyanka-foreign-driving-licence-mact-pay-and-recover">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">9 September 2026</span>
+        </div>
+        <h2>Sameer Gaba v. Priyanka &amp; Ors.: P&amp;H High Court Says a Foreign Driving Licence Without an International Permit Won't Defeat MACT Liability</h2>
+        <p>An Australian licence, no international permit, no Indian endorsement &mdash; and a driver's own criminal acquittal that doesn't "ipso facto exonerate" him from civil liability. The High Court upholds a pay-and-recover direction against a driver found to lack a valid licence at the time of a fatal accident, reaffirming Swaran Singh and its own Dilpreet Singh ruling.</p>
+        <p class="post-cite">Reported by LiveLaw, Bar &amp; Bench &amp; Law Trend, 8 September 2026 &middot; Justice Deepak Gupta &middot; Ss. 3, 149, 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/96-anuradha-bansal-v-district-magistrate-senior-citizens-act-daughter-in-law-eviction">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">9 September 2026</span>
+        </div>
+        <h2>Anuradha Bansal v. District Magistrate: P&amp;H High Court Says the Senior Citizens Act Can't Be Used to Evict an Estranged Daughter-in-Law</h2>
+        <p>A mother-in-law's eviction complaint under the Senior Citizens Act turns out to be a proxy for her son's matrimonial fight &mdash; the High Court holds the 2007 Act cannot adjudicate matrimonial or property disputes, and that an estranged daughter-in-law's independent right to reside in the shared household, recognised in S. Vanitha, survives it.</p>
+        <p class="post-cite">LPA-2464-2026 &middot; Justices Suvir Sehgal &amp; Rajesh Gaur &middot; Maintenance and Welfare of Parents and Senior Citizens Act, 2007 &middot; S. 17, Domestic Violence Act, 2005 &middot; (2021) 15 SCC 730</p>
+      </a>
+
+      <a class="post-card" href="/blog/95-live-in-relationship-legal-rights-in-india">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">8 September 2026</span>
+        </div>
+        <h2>Live-In Relationships in India: What the Law Actually Protects, and Where It Stops Short</h2>
+        <p>Article 21 protects the choice to cohabit, but maintenance, property and inheritance are worked out separately &mdash; the Velusamy conditions a relationship must meet for Domestic Violence Act maintenance, why property claims depend on proof of contribution, and how Tulsa v. Durghatiya and Section 16 HMA secure a live-in couple's children regardless.</p>
+        <p class="post-cite">(2008) 4 SCC 520 &middot; (2010) 10 SCC 469 &middot; (2013) 15 SCC 755 &middot; S. 2(f), Domestic Violence Act, 2005 &middot; S. 16, Hindu Marriage Act, 1955</p>
+      </a>
+
+      <a class="post-card" href="/blog/94-inderjit-kaur-v-state-of-haryana-custody-deception-not-cheating-406-420-ipc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">8 September 2026</span>
+        </div>
+        <h2>Inderjit Kaur v. State of Haryana: P&amp;H High Court Says Taking Children Away by Deception Doesn't, By Itself, Make Out Cheating or Criminal Breach of Trust</h2>
+        <p>A decade-old FIR alleging a mother-in-law spirited two children off to Italy under the pretext of a religious ceremony finally unravels &mdash; the High Court holds that custody obtained through deception cannot be entrustment of property under Section 406, nor delivery of property under Section 420, and quashes the FIR against the entire family as an abuse of process.</p>
+        <p class="post-cite">Reported by LiveLaw &amp; ApniLaw, 7 September 2026 &middot; Justice Manisha Batra &middot; Ss. 406, 420, 120-B &amp; 506, IPC &middot; S. 482, CrPC</p>
+      </a>
+
+      <a class="post-card" href="/blog/93-hit-and-run-compensation-section-161-164-motor-vehicles-act">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">7 September 2026</span>
+        </div>
+        <h2>Hit-and-Run Compensation Under Sections 161 &amp; 164 of the Motor Vehicles Act: How a Victim Gets Paid When the Driver Is Never Traced</h2>
+        <p>No identified vehicle, no traceable driver, no insurer to sue &mdash; how the 2022 Hit and Run Scheme's fixed &#8377;2 lakh death payout under Section 161 differs from Section 164's no-fault liability route, and why a claimant can often pursue both without giving up a fuller compensation claim later.</p>
+        <p class="post-cite">Compensation to Victims of Hit and Run Motor Accidents Scheme, 2022 &middot; Ss. 161, 162, 164 &amp; 164B, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/92-satnam-singh-v-state-of-punjab-judicial-file-theft-suspicion-not-proof">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">7 September 2026</span>
+        </div>
+        <h2>Satnam Singh v. State of Punjab: P&amp;H High Court Says a Vanished Judicial File and a Resiled Witness Cannot Add Up to a Theft Conviction</h2>
+        <p>A quarter-century after a judicial file vanished from a Gurdaspur courtroom, three of four accused have died and one witness has resiled &mdash; the High Court holds that mere presence in a courtroom and an unproven extra-judicial confession fall well short of the unbroken chain circumstantial evidence demands.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 304 &middot; Justice Mandeep Pannu &middot; Ss. 380 &amp; 201, IPC, 1860</p>
+      </a>
+
+      <a class="post-card" href="/blog/91-mutual-consent-divorce-section-13b-hindu-marriage-act-procedure">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">6 September 2026</span>
+        </div>
+        <h2>Mutual Consent Divorce Under Section 13B of the Hindu Marriage Act: The Two Motions, the Cooling Period, and When It Can Be Waived</h2>
+        <p>Faster and cheaper than a contested divorce, but not instantaneous &mdash; the two-motion structure every mutual consent petition follows, the six-month cooling period Section 13B(2) builds in, and how Amardeep Singh v. Harveen Kaur lets courts waive it where mediation has genuinely failed and the settlement is complete.</p>
+        <p class="post-cite">(2017) 8 SCC 746 &middot; S. 13B, Hindu Marriage Act, 1955 &middot; S. 28, Special Marriage Act, 1954</p>
+      </a>
+
+      <a class="post-card" href="/blog/90-richa-industries-pmla-bail-denied-fiduciary-abuse-economic-offence">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">6 September 2026</span>
+        </div>
+        <h2>₹236 Crore Bank Fraud: P&amp;H High Court Denies PMLA Bail, Says Abuse of Fiduciary Structures Demands Greater Circumspection</h2>
+        <p>Seven months in custody, a completed prosecution complaint, and a trial still at the pre-cognizance stage weren't enough &mdash; the High Court holds that specific, direct evidence of a fund-diversion scheme through shell companies calls for a more circumspect approach to Section 45 PMLA bail than the twin conditions ordinarily demand.</p>
+        <p class="post-cite">CRM-M-22257-2026 (O&amp;M) &middot; Justice Sumeet Goel &middot; S. 45, PMLA, 2002</p>
+      </a>
+
+      <a class="post-card" href="/blog/89-succession-certificate-vs-legal-heir-certificate-india">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">5 September 2026</span>
+        </div>
+        <h2>Succession Certificate vs. Legal Heir Certificate in India: What Each One Actually Proves, and Which You Need</h2>
+        <p>A bank account, an FD, or a PF balance a grieving family can't touch until they prove who's entitled to it &mdash; why a Tehsildar's legal heir certificate and a civil court's succession certificate do very different jobs, and why banks insist on the one that carries statutory indemnity under Section 381.</p>
+        <p class="post-cite">Ss. 372, 373, 381 &amp; 383, Indian Succession Act, 1925</p>
+      </a>
+
+      <a class="post-card" href="/blog/88-reliance-general-insurance-v-priyanka-das-functional-disability-open-market-mact">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">5 September 2026</span>
+        </div>
+        <h2>Reliance General Insurance Co. Ltd. v. Priyanka Das: Supreme Court Says a Job Saved by Employer Compassion Doesn't Reduce 100% Functional Disability</h2>
+        <p>Blinded, colostomised, and still drawing a salary only because her employer built a role around her &mdash; the Supreme Court holds that functional disability must track open-market earning capacity, not retention in an accommodated job, and raises her compensation to &#8377;3.77 crore.</p>
+        <p class="post-cite">2026 INSC 950 &middot; 2026 LiveLaw (SC) 897 &middot; Justices S.V.N. Bhatti &amp; N.V. Anjaria &middot; Ss. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/87-sameem-begum-v-k-venkat-swamy-parental-spousal-consortium-mact">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">4 September 2026</span>
+        </div>
+        <h2>Sameem Begum &amp; Ors. v. K. Venkat Swamy &amp; Anr.: Supreme Court Says Consortium Is an Indispensable Head of Motor Accident Compensation, Not an Afterthought</h2>
+        <p>A widow given a token &#8377;5,000 and three adult children given nothing under a lumped "conventional heads" award &mdash; the Supreme Court holds that spousal and parental consortium must be calculated separately for every legal representative, regardless of dependency, and recalculates the family's compensation upward.</p>
+        <p class="post-cite">2026 INSC 864 &middot; 2026 LiveLaw (SC) 809 &middot; Justices N. Kotiswar Singh &amp; N.V. Anjaria &middot; Ss. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/86-gursher-singh-sandhu-v-state-of-punjab-article-311-2-b-dsp-dismissal-quashed">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">4 September 2026</span>
+        </div>
+        <h2>Gursher Singh Sandhu v. State of Punjab: P&amp;H High Court Quashes a DSP's Dismissal Over the Lawrence Bishnoi Jail Interview, Says Non-Cooperation Alone Can't Skip a Departmental Inquiry</h2>
+        <p>Dismissed without a regular inquiry over the Lawrence Bishnoi jail-interview controversy, a Punjab Police DSP gets his job back &mdash; the High Court holds that Article 311(2)(b) demands a real, demonstrated impracticability before an inquiry can be skipped, and that responding to notices and seeking documents is the opposite of evading the process.</p>
+        <p class="post-cite">Reported by Bar &amp; Bench &amp; The Tribune, 2&ndash;3 September 2026 &middot; Justice Namit Kumar &middot; Art. 311(2)(b), Constitution of India</p>
+      </a>
+
+      <a class="post-card" href="/blog/85-judicial-separation-section-10-hindu-marriage-act">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">3 September 2026</span>
+        </div>
+        <h2>Judicial Separation Under Section 10 of the Hindu Marriage Act: What It Does, How It Differs From Divorce, and When Courts Have Refused It</h2>
+        <p>A halfway measure between staying married and divorcing &mdash; the same fault grounds as Section 13, but no dissolution of the marital tie, and a one-year non-cohabitation clock that can later open the door to divorce. Plus why the P&amp;H High Court called a second attempt at judicial separation, filed after a failed divorce petition on the same facts, a "gross abuse of the process of law."</p>
+        <p class="post-cite">(2001) 4 SCC 125 &middot; 2024 LiveLaw (PH) 162 &middot; Ss. 10, 13(1), 13(1A)(i) &amp; 23, Hindu Marriage Act, 1955</p>
+      </a>
+
+      <a class="post-card" href="/blog/84-manpreet-singh-v-state-of-punjab-school-bus-driver-higher-duty-of-care">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">3 September 2026</span>
+        </div>
+        <h2>Manpreet Singh v. State of Punjab: P&amp;H High Court Says a School Bus Driver Owes Children a "Higher Duty" to Drive Safely, Refuses to Cut His Sentence</h2>
+        <p>A Hoshiarpur school bus overturns, injuring children, teachers and the conductor &mdash; eight years on, the High Court refuses to reduce the driver's sentence for rash driving, holding that a professional entrusted with schoolchildren owes a higher duty of care than an ordinary motorist, and that the trial court's sentence was already lenient.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 305 &middot; Justice Shalini Singh Nagpal &middot; Ss. 279, 337 &amp; 338, IPC (Ss. 281 &amp; 125(a)/(b), BNS, 2023)</p>
+      </a>
+
+      <a class="post-card" href="/blog/83-nilesh-shantilal-patel-v-state-of-haryana-section-209-bns-quashing-cheque-bounce-settlement">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">3 September 2026</span>
+        </div>
+        <h2>Nilesh Shantilal Patel v. State of Haryana: P&amp;H High Court Quashes a Section 209 BNS Absconder FIR Once the Underlying Cheque-Bounce Case Was Settled</h2>
+        <p>Declared proclaimed persons for skipping a Section 138 NI Act complaint, then hit with a standalone non-appearance FIR that outlived the very complaint it came from &mdash; the High Court quashes it, holding a settled cheque case leaves nothing for the FIR to protect, and that it was registered without the written complaint Section 195 CrPC actually requires.</p>
+        <p class="post-cite">2026 NCPHHC 121132 &middot; Justice Manisha Batra &middot; S. 209, BNS, 2023 (corresponding to S. 174A, IPC) &middot; S. 195, CrPC &middot; S. 138, NI Act, 1881</p>
+      </a>
+
+      <a class="post-card" href="/blog/82-state-of-haryana-v-arun-sextipartite-test-section-27-evidence-act-acquittal">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">2 September 2026</span>
+        </div>
+        <h2>State of Haryana v. Arun &amp; Ors.: P&amp;H High Court Lays Down a Six-Fold Test for Disclosure Statements, Frees Four Men From Death Row</h2>
+        <p>A mother's snakebite story that unravels into a poisoning, a "parna" the crime-scene team had already found before any accused supposedly pointed it out, and a bottle of poison the police already held before the disclosure statement describing it &mdash; the High Court's new "sextipartite test" for Section 27 Evidence Act recoveries sends four men off death row.</p>
+        <p class="post-cite">Reported by LiveLaw &amp; The Tribune, 26&ndash;31 August 2026 &middot; Justices Anoop Chitkara &amp; Ramesh Chander Dimri &middot; S. 27, Evidence Act, 1872 &middot; Ss. 376-DA &amp; 302/34, IPC</p>
+      </a>
+
+      <a class="post-card" href="/blog/81-daljitinder-kaur-v-amarinder-singh-brar-video-conferencing-medical-certificate">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">2 September 2026</span>
+        </div>
+        <h2>Daljitinder Kaur v. Amarinder Singh Brar: P&amp;H High Court Says a Missing Medical Certificate Can't Sink a Plea to Record Evidence by Video Conferencing</h2>
+        <p>A 72-year-old plaintiff awaiting a knee replacement asked to depose by video conferencing instead of travelling &mdash; the trial court said no medical certificate, no case. The High Court disagrees, holding the Video Conferencing Rules exist precisely for cases like hers, and a missing certificate is a curable gap, not a threshold bar.</p>
+        <p class="post-cite">Reported by LiveLaw, 1 September 2026 &middot; Justice Deepinder Singh Nalwa &middot; CR-6441-2026 (O&amp;M) &middot; Arts. 225 &amp; 227, Constitution</p>
+      </a>
+
+      <a class="post-card" href="/blog/80-grounds-for-divorce-section-13-hindu-marriage-act">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">1 September 2026</span>
+        </div>
+        <h2>Grounds for Divorce Under Section 13 of the Hindu Marriage Act, 1955: A Complete Guide</h2>
+        <p>The nine fault grounds every Hindu Marriage Act petition rests on &mdash; adultery, cruelty and desertion chief among them &mdash; the wife's four additional grounds under Section 13(2), and how Samar Ghosh and Rakesh Raman have reshaped what counts as mental cruelty and prolonged separation.</p>
+        <p class="post-cite">(2006) 4 SCC 558 &middot; (2007) 4 SCC 511 &middot; (2023) 1 SCC 483 &middot; Ss. 13(1) &amp; 13(2), Hindu Marriage Act, 1955</p>
+      </a>
+
+      <a class="post-card" href="/blog/79-tenant-rights-against-illegal-eviction-india">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">1 September 2026</span>
+        </div>
+        <h2>Tenant Rights Against Illegal Eviction in India: What a Landlord Can and Cannot Do</h2>
+        <p>Padlocks, power cuts and thrown-out furniture aren't a shortcut to eviction &mdash; why a landlord needs valid notice and a Rent Controller's or civil court's order before recovering possession, and the civil and criminal remedies a forcibly dispossessed tenant actually has.</p>
+        <p class="post-cite">S. 106, Transfer of Property Act, 1882 &middot; Ss. 13 &amp; 15, Haryana Urban (Control of Rent &amp; Eviction) Act, 1973 &middot; Ss. 329, 331 &amp; 351, BNS, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/78-restitution-of-conjugal-rights-section-9-hindu-marriage-act">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">30 August 2026</span>
+        </div>
+        <h2>Restitution of Conjugal Rights Under Section 9 of the Hindu Marriage Act: What a Decree Actually Does, and Why It's Rarely the Whole Answer</h2>
+        <p>A remedy nominally about reconciliation that, in practice, doubles as the fastest lawful route to a no-fault divorce &mdash; who can file, what a restitution decree can and can't compel, and how the one-year non-compliance clock under Section 13(1A)(ii) actually works.</p>
+        <p class="post-cite">AIR 1984 SC 1562 &middot; (2017) 4 SCC 85 &middot; S. 9, Hindu Marriage Act, 1955 &middot; S. 13(1A)(ii), Hindu Marriage Act, 1955</p>
+      </a>
+
+      <a class="post-card" href="/blog/77-shamsher-singh-v-state-of-haryana-surety-bond-forfeiture-parole-proportionate">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">30 August 2026</span>
+        </div>
+        <h2>Shamsher Singh &amp; Anr. v. State of Haryana: P&amp;H High Court Says a Parole Surety Can't Be Forfeited in Full Just Because the Parolee Reoffended</h2>
+        <p>Two Rohtak sureties saw their entire &#8377;2 lakh bonds forfeited after the man they stood surety for was booked in a fresh murder case during his parole &mdash; the High Court holds forfeiture must be proportionate to the surety's own culpability, not automatic, and cuts the recoverable amount to &#8377;50,000 each.</p>
+        <p class="post-cite">Reported by LiveLaw, 29 August 2026 &middot; Justice Manisha Batra &middot; S. 528, BNSS, 2023 &middot; S. 10(2)(c), Haryana Good Conduct Prisoners (Temporary Release) Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/76-ranjit-kaur-v-union-of-india-war-injury-pension-arrears-three-year-limit">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">28 August 2026</span>
+        </div>
+        <h2>Ranjit Kaur v. Union of India &amp; Ors.: P&amp;H High Court Says a 1971 War-Injury Widow's Pension Arrears Cannot Be Capped at Three Years</h2>
+        <p>A shell injury from the 1971 Indo-Pak war, an entitlement nobody disputes, and an Armed Forces Tribunal order that still limited the arrears to three years before the claim &mdash; the High Court sets that cap aside, holding pension is a vested Article 300-A right the Union cannot ration once it concedes the claim was always valid.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 297 &middot; Justices Harsimran Singh Sethi &amp; Amarinder Singh Grewal &middot; Art. 300-A, Constitution &middot; Armed Forces Tribunal Act, 2007</p>
+      </a>
+
+      <a class="post-card" href="/blog/75-bala-v-ut-chandigarh-preventive-detention-pitndps-article-22-5">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">27 August 2026</span>
+        </div>
+        <h2>Bala v. UT Chandigarh &amp; Ors.: P&amp;H High Court Quashes a PITNDPS Detention Over a 45-Day Delay in Telling the Detenue She Could Petition the Centre</h2>
+        <p>A woman detained under the PITNDPS Act was told of her right to represent to state authorities within days &mdash; but her separate, constitutionally distinct right to petition the Central Government came 45 days late, and the representation then sat unresolved for months. The High Court holds the delay at every stage breached Article 22(5) and sets her free.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 295 &middot; Justice Virinder Aggarwal &middot; Art. 22(5), Constitution &middot; PITNDPS Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/74-jagga-ram-v-neelam-rani-maintenance-despite-subsisting-first-marriage">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">27 August 2026</span>
+        </div>
+        <h2>Jagga Ram v. Neelam Rani: P&amp;H High Court Says a Wife's Subsisting First Marriage Doesn't, By Itself, Defeat Her Maintenance Claim</h2>
+        <p>A husband argues his marriage is void because his wife's first marriage was never legally dissolved &mdash; the High Court disagrees, holding that years of cohabitation and a child born from the relationship can outweigh an undissolved first marriage under Section 125 CrPC, applying the Supreme Court's N. Usha Rani ruling.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 272 &middot; Justice Mandeep Pannu &middot; S. 125, CrPC, 1973</p>
+      </a>
+
+      <a class="post-card" href="/blog/73-reena-v-karnataka-srtc-acquittal-not-binding-mact-negligence">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">27 August 2026</span>
+        </div>
+        <h2>Reena v. Managing Director, KSRTC: Supreme Court Says a Bus Driver's Criminal Acquittal Cannot Dictate the MACT's Negligence Finding</h2>
+        <p>A Karnataka High Court order had cut a widow's compensation by attributing 50% contributory negligence to her deceased husband, treating the bus driver's benefit-of-doubt acquittal as "honourable" &mdash; the Supreme Court restores full liability on the corporation and enhances her award to &#8377;50.81 lakh.</p>
+        <p class="post-cite">2026 INSC 889 &middot; Justices S.V.N. Bhatti &amp; N.V. Anjaria &middot; Ss. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/72-neelam-sharma-v-amita-passan-court-fee-order-7-rule-11-cpc">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">26 August 2026</span>
+        </div>
+        <h2>Neelam Sharma &amp; Ors. v. Amita Passan &amp; Ors.: Supreme Court Says a Disputed Court-Fee Question Can't Kill a Suit at the Threshold</h2>
+        <p>A Panchkula property fight over a fraudulently transferred house turns on a smaller, procedural question &mdash; whether a plaint pleading joint possession can be thrown out for short-paying court fee. The Supreme Court sets aside a P&amp;H High Court order, holding the fixed-versus-ad-valorem question must wait for trial evidence.</p>
+        <p class="post-cite">2026 INSC 913 &middot; Justices S.V.N. Bhatti &amp; N.V. Anjaria &middot; Order VII Rule 11, CPC, 1908 &middot; S. 7(iv)(c), Court Fees Act, 1870</p>
+      </a>
+
+      <a class="post-card" href="/blog/71-amarjit-kaur-v-harbhajan-kaur-scribe-attesting-witness-will">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">26 August 2026</span>
+        </div>
+        <h2>Amarjit Kaur &amp; Ors. v. Harbhajan Kaur: P&amp;H High Court Says a Scribe Can Also Be an Attesting Witness to a Will</h2>
+        <p>A Ludhiana possession suit over a widow's house turns into a settled point of succession law &mdash; the High Court holds there's no bar on a scribe also serving as one of a Will's two attesting witnesses, so long as his intention to attest is independently shown on the evidence.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 291 &middot; Justice Vikas Suri &middot; S. 63, Indian Succession Act, 1925 &middot; S. 68, Evidence Act, 1872</p>
+      </a>
+
+      <a class="post-card" href="/blog/70-jamnabai-v-vasudev-mutation-entry-does-not-create-title">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">24 August 2026</span>
+        </div>
+        <h2>Jamnabai &amp; Ors. v. Vasudev &amp; Ors.: Supreme Court Says a Mutation Entry Neither Creates Nor Extinguishes Title to Land</h2>
+        <p>A family land dispute over jointly-inherited fields turns on a revenue entry that quietly shifted from two names to one &mdash; the Supreme Court restores the ousted co-owner's rights, holding that a mutation is not a conveyance and cannot substitute for proof of an actual relinquishment.</p>
+        <p class="post-cite">2026 LiveLaw (SC) 843 &middot; Justices Sanjay Karol &amp; Augustine George Masih &middot; S. 117, M.P. Land Revenue Code, 1959</p>
+      </a>
+
+      <a class="post-card" href="/blog/69-bhanu-parkash-v-state-of-haryana-dowry-death-dying-declaration-acquittal">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">24 August 2026</span>
+        </div>
+        <h2>Bhanu Parkash v. State of Haryana: P&amp;H High Court Says a Wife's Own Dying Declaration of Accidental Burning Can Defeat the Section 304-B Presumption</h2>
+        <p>Convicted in a 1998 dowry death case and sentenced to seven years, a Yamuna Nagar man is acquitted 28 years later &mdash; the High Court holds his wife's own contemporaneous account of an accidental kitchen fire, given to a doctor and a magistrate before her death, defeats the statutory presumption under Section 113-B.</p>
+        <p class="post-cite">Reported by LiveLaw &amp; ThePrint, 20&ndash;22 August 2026 &middot; Justice Mandeep Pannu &middot; S. 304-B, IPC &amp; S. 113-B, Evidence Act</p>
+      </a>
+
+      <a class="post-card" href="/blog/64-shreejita-pattnaik-v-arundhati-sahoo-child-disability-mact">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">9 August 2026</span>
+        </div>
+        <h2>Gayatree Pattnaik for Shreejita Pattnaik v. Arundhati Sahoo: Supreme Court Says a Child's Functional Disability, Not the Certified Percentage, Must Drive Compensation</h2>
+        <p>A tanker collision leaves a six-month-old infant paralysed for life, certified 90% disabled &mdash; the Supreme Court holds her functional disability must be treated as 100% since her earning capacity is wholly destroyed, and enhances her compensation to &#8377;83.38 lakh.</p>
+        <p class="post-cite">2026 INSC 785 &middot; Justices Ujjal Bhuyan &amp; N.V. Anjaria &middot; Ss. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/63-organised-gangs-sleeper-cells-bail-haryana-phhc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">9 August 2026</span>
+        </div>
+        <h2>"Disturbing Trend": P&amp;H High Court Grants Bail in a Firearms-Smuggling Case, But Orders Haryana to Explain Its Anti-Gang Strategy for Palwal, Faridabad and Gurugram</h2>
+        <p>Three accused walk free once investigation concludes and recoveries are complete &mdash; but the High Court uses the occasion to flag organised gangs and sleeper cells operating across three Haryana districts, and orders the State's Home Department to file a detailed affidavit on its anti-gang strategy.</p>
+        <p class="post-cite">Reported by The Tribune &amp; LiveLaw, 7 August 2026 &middot; Justice Sanjay Vashisth &middot; S. 483, BNSS, 2023 &middot; Arms Act, 1959</p>
+      </a>
+
+      <a class="post-card" href="/blog/62-domestic-violence-act-2005-how-to-file-complaint-reliefs-procedure">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">8 August 2026</span>
+        </div>
+        <h2>How to File a Domestic Violence Complaint in India: Reliefs, Procedure, and What Counts as a "Shared Household"</h2>
+        <p>Which Magistrate to approach, the protection, residence, monetary and custody reliefs available under Sections 18&ndash;22, and how Harsora and Satish Chander Ahuja reshaped who can be proceeded against and what counts as a shared household.</p>
+        <p class="post-cite">(2016) 10 SCC 165 &middot; (2021) 1 SCC 414 &middot; Ss. 3, 12 &amp; 18&ndash;23, Protection of Women from Domestic Violence Act, 2005</p>
+      </a>
+
+      <a class="post-card" href="/blog/61-sangeetha-v-ponni-marking-document-exhibit-not-proof-order-13-rule-3-cpc">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">8 August 2026</span>
+        </div>
+        <h2>S. Sangeetha &amp; Ors. v. Tmt. P. Ponni: Supreme Court Says Marking a Document as an Exhibit Is Not Proof of Its Contents</h2>
+        <p>A Madras probate fight over documents on family property transfers and other pending suits reaches the Supreme Court &mdash; which holds that Order XIII Rule 3 CPC is no licence to strike out documents at the threshold, and that exhibiting a document is only the first step toward proving it.</p>
+        <p class="post-cite">2026 INSC 813 &middot; Justices Sanjay Karol &amp; N. Kotiswar Singh &middot; Order XIII Rule 3, CPC, 1908</p>
+      </a>
+
+      <a class="post-card" href="/blog/60-cheque-bounce-compounding-after-conviction-section-138-ni-act">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">5 August 2026</span>
+        </div>
+        <h2>Convicted, Appeal Dismissed, Case Still Alive: P&amp;H High Court Says Cheque Bounce Offences Can Be Compounded Even at the Revision Stage</h2>
+        <p>A cheque-bounce accused convicted by a Magistrate and shot down on appeal before the Sessions Court might assume the case is now a lost cause &mdash; the High Court disagrees, holding for the third time in under a year that a genuine settlement can still compound the offence and wipe out the conviction, even at the revision stage.</p>
+        <p class="post-cite">Reported by LiveLaw, 5 August 2026 &middot; Justice Sumeet Goel &middot; CRM-M-58269-2025 &middot; Ss. 138 &amp; 147, NI Act &middot; Ss. 359 &amp; 528, BNSS, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/59-death-sentence-set-aside-defective-section-313-questioning-phhc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">5 August 2026</span>
+        </div>
+        <h2>One Composite Question, 424 Words Long: P&amp;H High Court Sets Aside Death Sentences for Two Convicts Over Defective Section 313 Questioning</h2>
+        <p>A trial court's Section 313 examination that skips the very medical evidence supplying the motive for a child's murder cannot support a death sentence &mdash; the High Court sets aside both convictions in a 12-year-old's rape-murder case and orders the trial reopened from the questioning stage, the third such ruling from this Bench in under a year.</p>
+        <p class="post-cite">Reported by LiveLaw, 4 August 2026 &middot; Justices Anoop Chitkara &amp; Sukhvinder Kaur &middot; S. 313, CrPC (S. 351, BNSS)</p>
+      </a>
+
+      <a class="post-card" href="/blog/58-framing-of-charge-speaking-order-medical-evidence-phhc">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">4 August 2026</span>
+        </div>
+        <h2>"Inscrutable Face of a Sphinx": P&amp;H High Court Quashes a Murder Charge Framed Without Reasons in a Tarn Taran Land-Dispute Case</h2>
+        <p>A charge of murder framed on the oral word of interested witnesses collides with a post-mortem report and a medical board opinion recording no injury to the neck &mdash; the High Court holds that charge-framing orders must be speaking orders, sets aside the trial court's non-speaking order, and remands the case for a fresh, reasoned decision.</p>
+        <p class="post-cite">Reported by Lawyer eNews, 4 August 2026 &middot; Justice N.S. Shekhawat &middot; Ss. 227 &amp; 228, CrPC &middot; Ss. 302 &amp; 304, IPC</p>
+      </a>
+
+      <a class="post-card" href="/blog/57-lis-pendens-section-52-property-sale-during-suit">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">4 August 2026</span>
+        </div>
+        <h2>Buy Land While a Suit Is Pending, and You Inherit the Suit's Fate: P&amp;H High Court Applies Lis Pendens Under Section 52 TPA</h2>
+        <p>Sale deeds executed in defiance of a live injunction, a compromise decree the buyers tried to brand as collusive, and a second appeal that goes nowhere &mdash; the High Court reaffirms that a purchaser mid-litigation steps into the vendor's shoes, and that a decree cannot be ignored as void without formally getting it set aside.</p>
+        <p class="post-cite">Reported by Lawyer eNews, 3 August 2026 &middot; Justice Harsh Bunger &middot; S. 52, Transfer of Property Act, 1882</p>
+      </a>
+
+      <a class="post-card" href="/blog/55-orphan-quota-recruitment-weightage-both-parents-dead-ph-high-court">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">4 August 2026</span>
+        </div>
+        <h2>HSSC Recruitment Case: P&amp;H High Court Says "Orphan" Means Both Parents Dead, Not Just the Father, Settling the Fate of Thousands of Haryana Police Jobs</h2>
+        <p>A Single Judge's 2023 order threatened to reopen the merit list for 5,000-plus constable and sub-inspector posts &mdash; the Division Bench restores HSSC's original definition, holding that a candidate with a living mother cannot claim the five-mark orphan weightage, and that courts cannot rewrite a clear recruitment clause.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 249 &middot; Justices Harsimran Singh Sethi &amp; Amarinder Singh Grewal &middot; HSSC Advt. No. 3 of 2018 &middot; Arts. 14 &amp; 16, Constitution</p>
+      </a>
+
+      <a class="post-card" href="/blog/56-chetna-sharma-v-pawan-sharma-100-percent-disability-child-mact">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">3 August 2026</span>
+        </div>
+        <h2>Ku. Chetna Sharma v. Pawan Sharma &amp; Ors.: Supreme Court Says a Permanently Paralyzed Child's Disability Must Be Treated as 100% for Compensation, Not the Certified Percentage</h2>
+        <p>An 80%-disability certificate doesn't cap what a permanently paralyzed five-year-old can recover &mdash; on the treating doctor's evidence that the condition is lifelong, the Supreme Court treats the disability as 100%, applies Baby Sakshi Greola's minimum-wage method, and enhances her compensation to &#8377;87.15 lakh.</p>
+        <p class="post-cite">2026 INSC 676 &middot; Justices N. Kotiswar Singh &amp; K. Vinod Chandran &middot; Ss. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/54-maintenance-section-144-bnss-wife-children-parents-procedure">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">1 August 2026</span>
+        </div>
+        <h2>Maintenance Under Section 144 BNSS: Who Can Claim, What You Need to Prove, and How to File</h2>
+        <p>Which court to approach, what the applicant must show against a spouse or parent with "sufficient means," the affidavit-of-assets procedure Rajnesh v. Neha now requires, and how unpaid maintenance is actually recovered under the renumbered BNSS provision.</p>
+        <p class="post-cite">(2021) 2 SCC 324 &middot; (2015) 6 SCC 353 &middot; S. 144, BNSS, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/53-shakuntala-v-robert-anthony-christian-succession-property-wifes-name">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">1 August 2026</span>
+        </div>
+        <h2>Shakuntala v. Robert Anthony: Supreme Court Says a Wife's Name on the Sale Deed Means the Property Is Hers, Not Her Husband's Estate</h2>
+        <p>A 1959 Bilaspur land purchase registered in two wives' names finally reaches the Supreme Court &mdash; which holds that Section 33 of the Indian Succession Act cannot treat property as a husband's estate when it was never legally his, and works out each wife's share on its own footing instead.</p>
+        <p class="post-cite">Reported by LiveLaw &amp; Law Trend, 30 July 2026 &middot; Justices Sanjay Karol &amp; N. Kotiswar Singh &middot; Ss. 25, 33, 35 &amp; 38, Indian Succession Act, 1925</p>
+      </a>
+
+      <a class="post-card" href="/blog/52-icici-lombard-v-arti-devi-pay-and-recover-2019-amendment">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">1 August 2026</span>
+        </div>
+        <h2>ICICI Lombard General Insurance Co. Ltd. v. Arti Devi &amp; Ors.: Allahabad High Court Says the 2019 Motor Vehicles Amendment Didn't Kill the "Pay and Recover" Principle</h2>
+        <p>Insurers argued that Parliament quietly killed "pay and recover" when it dropped the old Section 149(4) proviso from the 2019 amendment &mdash; the Allahabad High Court disagrees, holding the indemnification duty in Section 147(6) keeps the doctrine alive for accidents after 1 April 2022 too, and that Swaran Singh remains good law.</p>
+        <p class="post-cite">2025:AHC:14110 &middot; MANU/UP/0194/2025 &middot; Justice Kshitij Shailendra &middot; Ss. 149 &amp; 150, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/51-reliance-general-insurance-v-om-parkash-invalid-license-pay-and-recover">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">1 August 2026</span>
+        </div>
+        <h2>Reliance General Insurance Co. Ltd. v. Om Parkash &amp; Ors.: Supreme Court Says an Insurer Isn't Ultimately Liable Where the Driver's Licence Was Invalid, But Must Still Pay and Recover</h2>
+        <p>A 2009 Panipat accident, a licence renewed only after a data-migration gap the transport department never proved with primary evidence &mdash; the Supreme Court restores the Tribunal's finding that the insurer isn't ultimately liable, applies "pay and recover" so the victim still gets paid, and puts the recovery burden on the owner and driver.</p>
+        <p class="post-cite">Reported by Law Trend &amp; Business Standard, 30&ndash;31 July 2026 &middot; Justices Sanjay Karol &amp; N. Kotiswar Singh &middot; S. 149, Motor Vehicles Act, 1988 &middot; Ss. 61&ndash;65, Evidence Act, 1872</p>
+      </a>
+
+      <a class="post-card" href="/blog/50-kulvir-singh-v-state-of-punjab-abetment-suicide-loan-demand-quashed">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">1 August 2026</span>
+        </div>
+        <h2>Kulvir Singh &amp; Rajvir Kaur v. State of Punjab: P&amp;H High Court Says Demanding Loan Repayment Isn't Abetment of Suicide Without a Proximate Overt Act</h2>
+        <p>A 2016 Jalandhar family suicide named eight people in its note, but the High Court quashes the case against a couple accused of pressing for loan recovery &mdash; holding that persistent repayment demands, without a specific, proximate act of instigation, don't meet Section 306 IPC's threshold.</p>
+        <p class="post-cite">Reported by LiveLaw &amp; Law Trend, 30 July 2026 &middot; Justice Manisha Batra &middot; S. 306 &amp; S. 107, IPC, 1860 &middot; S. 482, CrPC</p>
+      </a>
+
+      <a class="post-card" href="/blog/49-section-187-2-bnss-police-custody-in-parts">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">30 July 2026</span>
+        </div>
+        <h2>State of Andhra Pradesh v. Suda Suresh Veera Venkata Naga Raju: Supreme Court Says Police Custody Under Section 187(2) BNSS Can Be Sought in Parts, Not Just in the First 15 Days</h2>
+        <p>Ruling in a custodial-death case, the Supreme Court holds that the new criminal law's fifteen-day police custody cap need not be used up in the first fortnight of remand &mdash; it can be drawn down in instalments across the entire 40- or 60-day detention window, and sets aside an Andhra Pradesh High Court condition that had frozen it at eight days.</p>
+        <p class="post-cite">2026 LiveLaw (SC) 722 &middot; Justices Vikram Nath &amp; Sandeep Mehta &middot; S. 187(2) &amp; (3), BNSS, 2023 &middot; S. 38, BNSS, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/48-pilkhani-panchayat-power-substation-quashing-cost">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">30 July 2026</span>
+        </div>
+        <h2>Pilkhani Gram Panchayat Case: P&amp;H High Court Quashes 8-Year Criminal Case Over Land Given for a Power Sub-Station, Calls It "Total Misuse" of Criminal Law</h2>
+        <p>A sarpanch and eight panches who gave up village common land so their Ambala village could finally get electricity spent eight years fighting a private complaint accusing them of forgery and cheating &mdash; the High Court quashes it as vexatious, calls their initiative a model for other panchayats, and slaps the complainant with costs.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 242 &middot; Justice Sanjay Vashisth &middot; S. 482, CrPC / S. 528, BNSS, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/47-madan-mohan-v-thakar-dass-bona-fide-requirement-section-115-cpc">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">29 July 2026</span>
+        </div>
+        <h2>Madan Mohan v. Thakar Dass: Supreme Court Says a Storage Shop "Lying Vacant" Doesn't Defeat a Landlord's Bona Fide Requirement, and Reins In Section 115 CPC Revisions</h2>
+        <p>A landlady's "trash" shop becomes the reason a High Court revision reverses her eviction decree &mdash; until the Supreme Court restores it, holding that a space unfit for the landlord's actual purpose isn't a real alternative, and that Section 115 CPC gives no licence to reappreciate concurrent findings of fact.</p>
+        <p class="post-cite">2026 INSC 730 &middot; Justices Sanjay Karol &amp; Augustine George Masih &middot; S. 13, East Punjab Urban Rent Restriction Act, 1949 &middot; S. 115, CPC</p>
+      </a>
+
+      <a class="post-card" href="/blog/46-krishnan-narayana-v-state-of-andhra-pradesh-seized-vehicle-interim-custody">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">29 July 2026</span>
+        </div>
+        <h2>Krishnan Narayana v. State of Andhra Pradesh: Supreme Court Says a Registration Certificate Alone Cannot Decide Who Gets Interim Custody of a Seized Vehicle</h2>
+        <p>Two companies, one director, and a fleet of seized excavators later, the Supreme Court holds that a vehicle's RC is relevant but not conclusive for interim custody under Sections 451 and 457 CrPC &mdash; possession, financing, and use can outweigh paperwork, especially when the registration itself is under a cloud.</p>
+        <p class="post-cite">2026 INSC 748 &middot; 2026 LiveLaw (SC) 724 &middot; Justices Sanjay Karol &amp; Augustine George Masih &middot; Ss. 451 &amp; 457, CrPC, 1973</p>
+      </a>
+
+      <a class="post-card" href="/blog/44-maharaj-saran-v-state-of-punjab-section-66-it-act-bailable">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">28 July 2026</span>
+        </div>
+        <h2>Maharaj Saran v. State of Punjab: Supreme Court Says Section 66 IT Act Offences Are Bailable, Reversing the Punjab &amp; Haryana High Court</h2>
+        <p>A habeas corpus plea over an airport detention under a Look Out Circular leads the Supreme Court to correct a Punjab &amp; Haryana High Court observation &mdash; holding that Section 66 of the IT Act, read with Section 77B, is a bailable offence, not a non-bailable one.</p>
+        <p class="post-cite">2026 LiveLaw (SC) 707 &middot; Justices M.M. Sundresh &amp; Prasanna B. Varale &middot; Ss. 66 &amp; 77B, Information Technology Act, 2000</p>
+      </a>
+
+      <a class="post-card" href="/blog/45-jagdish-narayan-v-karan-singh-mact-agricultural-income-notional">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">28 July 2026</span>
+        </div>
+        <h2>Jagdish Narayan v. Karan Singh: Supreme Court Says Unproven Farm Income Must Be Assessed as a Labourer's Notional Income</h2>
+        <p>A claimant's land ownership documents were not enough to prove he was a working farmer earning &#8377;10,000 a month &mdash; the Supreme Court falls back on the Ramachandrappa labourer-income benchmark, escalated year on year, to fix his compensation instead.</p>
+        <p class="post-cite">Reported by LawBeat, 21 July 2026 &middot; Justices N. Kotiswar Singh &amp; K. Vinod Chandran &middot; Ss. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/43-shishu-pal-v-surjeet-supreme-court-homemaker-loss-of-domestic-care-mact">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">27 July 2026</span>
+        </div>
+        <h2>Shishu Pal @ Shish Ram v. Surjeet: Supreme Court Creates a New "Loss of Domestic Care" Head, Values a Homemaker's Work at &#8377;30,000 a Month</h2>
+        <p>A homemaker's death in a 2001 Sirsa road accident finally reaches the Supreme Court after two decades &mdash; which uses the appeal to fix &#8377;30,000/month as the floor value of unpaid domestic labour, create a distinct "Loss of Domestic Care" head, and call homemakers "Nation Builders."</p>
+        <p class="post-cite">2026 INSC 634 &middot; 2026 LiveLaw (SC) 617 &middot; Justices Sanjay Karol &amp; N. Kotiswar Singh &middot; Ss. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/42-saksham-rathore-v-state-of-haryana-battle-casualty-compassionate-appointment">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">27 July 2026</span>
+        </div>
+        <h2>Saksham Rathore v. State of Haryana: P&amp;H High Court Says a "Battle Casualty" Cannot Be Denied Compassionate Appointment by Calling Him Not a "Martyr"</h2>
+        <p>A Brigadier dies of a brain clot triggered by high-altitude service during the Galwan stand-off, and Haryana rejects his son's job claim three times by arguing he wasn't a "martyr" &mdash; the High Court calls the state's stand "crass and ignorant" and orders compassionate appointment within four months.</p>
+        <p class="post-cite">Order dated 16 July 2026 &middot; Justice Nidhi Gupta &middot; Art. 226, Constitution &middot; Haryana Compassionate Appointment (Battle Casualty) Policy, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/41-ndps-arrest-memo-not-grounds-of-arrest-heroin-bail">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">26 July 2026</span>
+        </div>
+        <h2>Amritpal Kaur @ Amrit Kaur v. State of Punjab: P&amp;H High Court Grants NDPS Bail In a 10-Kilogram Drone-Heroin Case, Holding an Arrest Memo Is Not Grounds Of Arrest</h2>
+        <p>Bail granted in a commercial-quantity, cross-border drone-heroin recovery not on the merits of the seizure but on a constitutional defect &mdash; the police handed over an arrest memo, but never separately communicated the grounds of arrest as Article 22(1) requires, applying the Supreme Court's two-hour rule from Mihir Rajesh Shah.</p>
+        <p class="post-cite">CRM-M-7299-2026 (O&amp;M) &middot; 2026:PHHC:100294 &middot; Justice Virinder Aggarwal &middot; Art. 22(1), Constitution &middot; S. 52(1), NDPS Act, 1985</p>
+      </a>
+
+      <a class="post-card" href="/blog/39-dilip-agarwal-v-rajshri-agarwal-mact-murder-inside-vehicle">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">26 July 2026</span>
+        </div>
+        <h2>Dilip Agarwal v. Rajshri Agarwal: Supreme Court Says There Is No Motor Accident Compensation Where a Death Inside a Vehicle Is Not Causally Linked to Its Use</h2>
+        <p>A friend acquitted of murder in a "last seen together" case still faced a MACT award on the theory that the death happened inside his car &mdash; the Supreme Court holds that a vehicle's mere presence in the narrative cannot satisfy Section 166's "arising out of the use" test without an actual evidentiary link.</p>
+        <p class="post-cite">2026 INSC 736 &middot; Justices Sanjay Karol &amp; Augustine George Masih &middot; Ss. 165, 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/38-sukhraj-kaur-chahal-v-state-of-punjab-chandigarh-periphery-forest-land">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">26 July 2026</span>
+        </div>
+        <h2>Sukhraj Kaur Chahal v. State of Punjab: P&amp;H High Court Halts Construction and Land Transfers in 16 Chandigarh Periphery Villages Pending Forest Land Demarcation</h2>
+        <p>A Supreme Court demarcation order from 2014 sat unexecuted for over a decade while construction and land transfers continued unchecked &mdash; the High Court freezes the status quo across sixteen Shivalik villages and gives Punjab six weeks to finish what it was told to do twelve years ago.</p>
+        <p class="post-cite">Order dated 22 July 2026 &middot; Acting CJ Ashwani Kumar Mishra &amp; Justice Rohit Kapoor &middot; Punjab Land Preservation Act, 1900</p>
+      </a>
+
+      <a class="post-card" href="/blog/38-paramjit-kaur-visa-fraud-newspaper-notice-fir-quashing">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">26 July 2026</span>
+        </div>
+        <h2>Paramjit Kaur v. State of Punjab: P&amp;H High Court Says Visa Fraud Accused Must First Publish Her FIRs in Newspapers Before Quashing Is Even Considered</h2>
+        <p>Before even weighing a compromise-based quashing plea in an overseas placement fraud case, the High Court orders the accused to publish her full criminal antecedents &mdash; pending, decided and quashed FIRs alike &mdash; in five newspapers, two of them Punjabi.</p>
+        <p class="post-cite">Reported 22&ndash;23 July 2026 &middot; Justice Alok Jain &middot; Ss. 420 &amp; 406 IPC &middot; Punjab Travel Professionals (Regulation) Act</p>
+      </a>
+
+      <a class="post-card" href="/blog/37-anticipatory-bail-section-482-bnss-how-to-apply">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">23 July 2026</span>
+        </div>
+        <h2>How to Get Anticipatory Bail in India: Section 482 BNSS Explained</h2>
+        <p>Who can apply, which court to approach first, what the application must contain, and the factors courts weigh under Sibbia and Sushila Aggarwal &mdash; a practical guide to pre-arrest bail under the renumbered BNSS provision.</p>
+        <p class="post-cite">AIR 1980 SC 1632 &middot; (2020) 5 SCC 1 &middot; S. 482, BNSS, 2023</p>
+      </a>
+
+      <a class="post-card" href="/blog/36-surmukh-singh-v-debo-jat-custom-ancestral-property-will">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">23 July 2026</span>
+        </div>
+        <h2>Surmukh Singh v. Smt. Debo: P&amp;H High Court Says Custom Lets an Issueless Jat Will Ancestral Property to a Caregiver</h2>
+        <p>An unchallenged 1978 decree, decades of cohabitation, and the customary "services rendered" exception to alienating ancestral land &mdash; the High Court upholds a caregiver's inheritance over collateral relatives who surfaced only after the proprietor's death.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 229 &middot; Justice Harkesh Manuja</p>
+      </a>
+
+      <a class="post-card" href="/blog/35-haryana-good-conduct-prisoners-temporary-release-act-2022-furlough-parole">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">21 July 2026</span>
+        </div>
+        <h2>Furlough, Parole, and the Haryana Good Conduct Prisoners (Temporary Release) Act, 2022: Who Grants What, and on What Yardstick</h2>
+        <p>Furlough as an earned incentive that counts towards the sentence, versus three distinct kinds of need-based parole that don't &mdash; plus the hardcore-convict bar, the layered grant authorities from Superintendent Jail to Divisional Commissioner, and what overstay actually costs a prisoner.</p>
+        <p class="post-cite">Haryana Act No. 15 of 2022 &middot; Ss. 3&ndash;6 &amp; 9&ndash;12</p>
+      </a>
+
+      <a class="post-card" href="/blog/34-child-custody-when-parents-live-separately-matrimonial-disputes">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">21 July 2026</span>
+        </div>
+        <h2>Child Custody When Parents Live Separately: Jurisdiction, the Welfare Test, and Visitation Rights Explained</h2>
+        <p>Which court has jurisdiction, why "welfare of the child" always beats a parent's legal right, the age, gender and stability yardsticks courts actually apply, and how visitation is structured &mdash; a complete guide for parents living apart owing to matrimonial disputes.</p>
+        <p class="post-cite">S. 9, Guardians and Wards Act, 1890 &middot; S. 6, Hindu Minority and Guardianship Act, 1956 &middot; (2009) 1 SCC 42</p>
+      </a>
+
+      <a class="post-card" href="/blog/33-manoj-munna-v-state-of-chhattisgarh-last-seen-together-doctrine">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">21 July 2026</span>
+        </div>
+        <h2>Manoj @ Munna v. State of Chhattisgarh: Supreme Court Says "Last Seen Together" Is Weak Evidence That Cannot, By Itself, Sustain a Murder Conviction</h2>
+        <p>Over 21 years after a tractor driver was found burnt and murdered, the Supreme Court acquits the sole convicted accused &mdash; reaffirming the Sharad Birdhichand Sarda golden rules and clarifying that Section 106 Evidence Act cannot fill a gap the prosecution's own evidence leaves open.</p>
+        <p class="post-cite">2025 INSC 1466 &middot; Justices Sanjay Karol &amp; Prashant Kumar Mishra &middot; Ss. 302 &amp; 201 IPC &middot; S. 106, Evidence Act</p>
+      </a>
+
+      <a class="post-card" href="/blog/32-govind-v-state-of-haryana-recovery-hostile-witnesses-acquittal">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">21 July 2026</span>
+        </div>
+        <h2>Govind v. State of Haryana: Supreme Court Acquits a Life Convict Where Hostile Eyewitnesses, Unproven Motive, and a Shaky Recovery Left the Prosecution's Case Hanging by a Pistol</h2>
+        <p>A brother-eyewitness turns hostile, the alleged motive belongs to acquitted co-accused, and a pistol recovered from an unlocked family iron box sits in the Malkhana for 19 unexplained days before reaching the FSL &mdash; the Supreme Court holds none of it proves guilt beyond reasonable doubt.</p>
+        <p class="post-cite">2025 INSC 1318 &middot; Justices J.K. Maheshwari &amp; Vijay Bishnoi &middot; S. 302 IPC &middot; S. 27, Evidence Act</p>
+      </a>
+
+      <a class="post-card" href="/blog/31-union-of-india-v-dharmender-singh-railways-act-section-160">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">21 July 2026</span>
+        </div>
+        <h2>Union of India v. Dharmender Singh: P&amp;H High Court Says Breaking a Railway Level-Crossing Gate Needs Intent, Not Just Rash Driving</h2>
+        <p>A vehicle rams a closing gate boom, an RPF confessional statement is neither in the accused's handwriting nor independently attested, and the gate wasn't even fully closed &mdash; the High Court upholds an acquittal under Section 160(2) of the Railways Act.</p>
+        <p class="post-cite">2026(1) RCR (Criminal) 472 &middot; 2025 NCPHHC 176900 &middot; Justice Sukhvinder Kaur &middot; S. 160(2), Railways Act, 1989</p>
+      </a>
+
+      <a class="post-card" href="/blog/30-how-mact-compensation-is-calculated">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">21 July 2026</span>
+        </div>
+        <h2>How Is Compensation Calculated in a Motor Accident Claim? The Structured Formula, Explained</h2>
+        <p>Income, future prospects, personal-expense deductions, the Sarla Verma multiplier table, and conventional heads &mdash; the five-step formula every MACT award in Haryana is built on, and where advocates can actually move the number.</p>
+        <p class="post-cite">(2009) 6 SCC 121 &middot; (2017) 16 SCC 680 &middot; Ss. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/29-advance-india-projects-v-ireo-oberoi-gurugram-licence">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">21 July 2026</span>
+        </div>
+        <h2>Advance India Projects Ltd. v. IREO Group &amp; Oberoi Realty: P&amp;H High Court Halts Fresh Allotments in a ₹8,000 Crore Gurugram Project Over a Licence-Transfer Dispute</h2>
+        <p>A disputed MoU, a licence migrated to a new developer, and roughly 350 units already sold &mdash; the High Court freezes further allotments in Oberoi's 'Three Sixty North' project until Haryana's town planning authority decides a pending complaint.</p>
+        <p class="post-cite">P&amp;H HC, interim order 7 July 2026 &middot; Justices Jasgurpreet Singh Puri &amp; Sanjiv Berry &middot; Haryana Development and Regulation of Urban Areas Act, 1975</p>
+      </a>
+
+      <a class="post-card" href="/blog/28-documents-needed-to-file-for-divorce-in-india">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">20 July 2026</span>
+        </div>
+        <h2>Documents Needed to File for Divorce in India: A Practical Checklist</h2>
+        <p>From marriage proof and settlement agreements for mutual consent petitions to medical records and income affidavits for contested cases &mdash; the document checklist every divorce petitioner in Haryana should assemble before filing.</p>
+        <p class="post-cite">Hindu Marriage Act, 1955 &middot; Special Marriage Act, 1954 &middot; Family Courts Act, 1984</p>
+      </a>
+
+      <a class="post-card" href="/blog/27-mact-orders-must-give-reasoned-findings-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">20 July 2026</span>
+        </div>
+        <h2>Oriental Insurance Co. Ltd. v. Durg Roadways: Supreme Court Says MACT Orders Cannot Just Recite Pleadings Without Reasoning</h2>
+        <p>While upholding an insurer's liability for a Nepal bus accident, the Supreme Court expresses "considerable disturbance" at Tribunal orders that record evidence at length but never explain how it leads to the final award &mdash; and links reasoned orders to fewer appeals and faster disposal.</p>
+        <p class="post-cite">2026 LiveLaw (SC) 696 &middot; Justices Sanjay Karol &amp; N. Kotiswar Singh &middot; Ss. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/26-suspicious-circumstances-doctrine-proving-a-will">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">18 July 2026</span>
+        </div>
+        <h2>Jagwinder Singh v. Ramandeep Khimareet Kaur: P&amp;H High Court Rejects a Will Executed in Favour of a Four-Year-Old</h2>
+        <p>A 1984 Will surfaces only after the testator's death, naming a toddler as beneficiary &mdash; the High Court applies the suspicious circumstances doctrine to uphold two lower courts' rejection of the document and protects the natural heirs' share in ancestral farmland.</p>
+        <p class="post-cite">RSA No. 2630 of 2025 (O&amp;M) &middot; Justice Vikram Aggarwal &middot; S. 63, Indian Succession Act, 1925</p>
+      </a>
+
+      <a class="post-card" href="/blog/25-pcpndt-act-doctor-criminal-liability-registration-panel">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">18 July 2026</span>
+        </div>
+        <h2>Dr. Shyam Bihari v. State of Haryana: P&amp;H High Court Says a Doctor Can't Be Prosecuted Merely Because His Name Stayed on a Clinic's Panel</h2>
+        <p>A radiologist who had left a Hansi diagnostic centre years earlier is implicated solely because his name remained on its registration panel &mdash; the High Court restores his discharge, holding administrative residue is not proof of criminal involvement under the PCPNDT Act.</p>
+        <p class="post-cite">CRR-3912-2018 (O&amp;M) &middot; Justice Yashvir Singh Rathor &middot; PCPNDT Act, 1994</p>
+      </a>
+
+      <a class="post-card" href="/blog/24-bail-criminal-antecedents-not-sole-ground-refusal">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">17 July 2026</span>
+        </div>
+        <h2>Sucha Singh v. State of Haryana: P&amp;H High Court Says Criminal Antecedents Alone Cannot Justify Refusing Bail</h2>
+        <p>A Fatehabad attempt-to-murder case sees bail granted after 9+ months in custody with trial nowhere near conclusion &mdash; the High Court holds the State cannot defeat a bail plea merely by pointing to other pending cases against the accused.</p>
+        <p class="post-cite">2025 NCPHHC 155741 &middot; Justice Rupinderjit Chahal &middot; S. 483, BNSS &middot; Ss. 307, 34, 427 &amp; 506 IPC</p>
+      </a>
+
+      <a class="post-card" href="/blog/23-section-175-bnss-affidavit-complaints-against-public-servants">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">17 July 2026</span>
+        </div>
+        <h2>XXX v. State of Kerala: Supreme Court Says Complaints Against Public Servants Must Be Backed by an Affidavit Under Section 175(4) BNSS</h2>
+        <p>Ruling on a brand-new BNSS provision for the first time, the Supreme Court holds Section 175(4)'s protection for public servants operates alongside &mdash; not instead of &mdash; the affidavit safeguard in Section 175(3), and lays down a three-step guide for magistrates handling such complaints.</p>
+        <p class="post-cite">2026 INSC 88 &middot; Justices Dipankar Datta &amp; Manmohan &middot; Ss. 175(3) &amp; 175(4), BNSS</p>
+      </a>
+
+      <a class="post-card" href="/blog/22-bail-cancelled-gender-age-not-sufficient-overt-acts">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">17 July 2026</span>
+        </div>
+        <h2>Rekha K.C. v. Jyothibai: Supreme Court Cancels Bail Granted on Gender and Age Alone, Without Discussing the Overt Acts</h2>
+        <p>A High Court bail order in a murder case leaned on the accused's gender, age, and clean record &mdash; and nothing else. The Supreme Court sets it aside, holding the proviso to Section 437(1) CrPC is a discretion to be reasoned, not a shortcut around the allegations.</p>
+        <p class="post-cite">Crl. Appeal No. 5508 of 2025 &middot; Justices B.V. Nagarathna &amp; R. Mahadevan &middot; Ss. 437(1) &amp; 439 CrPC</p>
+      </a>
+
+      <a class="post-card" href="/blog/21-section-319-crpc-summoning-additional-accused-restraint">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">17 July 2026</span>
+        </div>
+        <h2>Rajjan Lal @ Rajanu v. State of Uttar Pradesh: Supreme Court Says Mere Presence in an FIR Cannot Justify Summoning Additional Accused Under Section 319</h2>
+        <p>Four of five FIR-named persons were never chargesheeted after investigation cleared them. The Supreme Court upholds the refusal to summon them under Section 319 CrPC, holding that trial evidence &mdash; not FIR accusations &mdash; must show the additional accused's involvement.</p>
+        <p class="post-cite">2025 INSC 1421 &middot; Justices Ahsanuddin Amanullah &amp; K. Vinod Chandran &middot; S. 319, CrPC</p>
+      </a>
+
+      <a class="post-card" href="/blog/20-cheque-bounce-jurisdiction-section-142-ni-act-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">17 July 2026</span>
+        </div>
+        <h2>Jai Balaji Industries Ltd. v. M/s HEG Ltd.: Supreme Court Settles Where to File a Cheque Bounce Complaint</h2>
+        <p>Years of conflicting rulings on Section 138 NI Act jurisdiction are resolved &mdash; the Supreme Court holds a cheque bounce complaint must be filed where the payee's home bank branch is situated, even if the cheque was deposited for collection somewhere else entirely.</p>
+        <p class="post-cite">2025 INSC 1362 &middot; Justices J.B. Pardiwala &amp; R. Mahadevan &middot; Ss. 138 &amp; 142(2), Negotiable Instruments Act, 1881</p>
+      </a>
+
+      <a class="post-card" href="/blog/19-senior-citizens-act-proceedings-abate-on-death">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">17 July 2026</span>
+        </div>
+        <h2>Senior Citizens Act Proceedings Die With the Senior Citizen: P&amp;H High Court Sends Family Settlement Disputes Back to Civil Court</h2>
+        <p>A senior citizen's death during pending Tribunal proceedings raises a simple but consequential question &mdash; does the case survive? The High Court holds the proceedings abate, and that a dispute over a family settlement doesn't change their essentially personal, welfare-driven character.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 235 &middot; Justice Kirti Singh &middot; Maintenance and Welfare of Parents and Senior Citizens Act, 2007</p>
+      </a>
+
+      <a class="post-card" href="/blog/18-uapa-bail-denied-conspiracy-murder-court-premises">
+        <div class="post-meta">
+          <span class="post-category">Criminal Law</span>
+          <span class="post-date">17 July 2026</span>
+        </div>
+        <h2>Conspiracy to Murder Inside Court Premises Is Terror, Not Just Crime: P&amp;H High Court Denies UAPA Bail</h2>
+        <p>An accused linked to designated terrorist Goldy Brar's network is denied bail over a plot to kill a rival inside a courthouse &mdash; the High Court holds that if people aren't safe inside court premises, the public at large is naturally terrorised, meeting UAPA's threshold.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 237 &middot; Justices Deepak Sibal &amp; Lapita Banerji &middot; Unlawful Activities (Prevention) Act, 1967</p>
+      </a>
+
+      <a class="post-card" href="/blog/17-prolonged-separation-mental-cruelty-divorce-supreme-court">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">16 July 2026</span>
+        </div>
+        <h2>ST v. VS: Supreme Court Holds Prolonged Separation Can Be Treated as Mental Cruelty Under the Hindu Marriage Act</h2>
+        <p>Two doctors separated for over fifteen years reach the Supreme Court &mdash; which holds that prolonged separation and cessation of cohabitation can themselves amount to mental cruelty under Section 13(1)(ia), and invokes Article 142 to end an irretrievably broken marriage.</p>
+        <p class="post-cite">2026 INSC 620 &middot; Justices Sanjay Karol &amp; Augustine George Masih &middot; S. 13(1)(ia), Hindu Marriage Act, 1955</p>
+      </a>
+
+      <a class="post-card" href="/blog/16-mediclaim-not-deductible-motor-accident-compensation">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">16 July 2026</span>
+        </div>
+        <h2>New India Assurance v. Dolly Satish Gandhi: Supreme Court Says Mediclaim Reimbursement Cannot Be Deducted From Motor Accident Compensation</h2>
+        <p>Settling a split among High Courts, the Supreme Court holds that Mediclaim reimbursement cannot be set off against MACT compensation &mdash; one is a statutory entitlement under the Motor Vehicles Act, the other a private contractual benefit.</p>
+        <p class="post-cite">2026 INSC 498 &middot; Justices Sanjay Karol &amp; Vipul M. Pancholi &middot; S. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/15-mother-custody-child-below-five-habeas-corpus-ph-high-court">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial Law</span>
+          <span class="post-date">15 July 2026</span>
+        </div>
+        <h2>"Grave Cruelty": P&amp;H High Court Orders Return of Child to Mother, Rejects In-Laws' Plea That a Pregnant Woman Can't Parent Her Firstborn</h2>
+        <p>A three-year-old is ordered returned to his mother after the High Court rejects the in-laws' argument that her pregnancy makes her unfit to care for her firstborn &mdash; reaffirming that custody below age five ordinarily stays with the mother unless she is shown wholly unsuitable.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 232 &middot; Justice Jasjit Singh Bedi &middot; S. 6, Hindu Minority and Guardianship Act, 1956</p>
+      </a>
+
+      <a class="post-card" href="/blog/14-section-22-hindu-succession-act-agricultural-land-class-i-heirs">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">15 July 2026</span>
+        </div>
+        <h2>Mahinder &amp; Others v. Puran Singh: Supreme Court Holds Section 22 HSA's Preferential Right Extends to Agricultural Land</h2>
+        <p>A co-heir's suit over unregistered farmland sold without first offering it to him reaches the Supreme Court &mdash; which holds Section 22 of the Hindu Succession Act survives the constitutional challenge that felled Punjab's old pre-emption law, and applies fully to agricultural land.</p>
+        <p class="post-cite">2026 INSC 698 &middot; Justices Sanjay Karol &amp; Nongmeikapam Kotiswar Singh &middot; S. 22, Hindu Succession Act, 1956</p>
+      </a>
+
+      <a class="post-card" href="/blog/13-specific-performance-suit-limitation-order-7-rule-11-cpc">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">14 July 2026</span>
+        </div>
+        <h2>Shobha Vasant Bhoir v. Soni: Supreme Court Rejects a 38-Year-Delayed Specific Performance Suit</h2>
+        <p>An unregistered 1984 agreement to sell finally reaches court in 2022 &mdash; the Supreme Court holds the suit was hopelessly time-barred on its own averments and orders the plaint rejected under Order VII Rule 11(d) CPC.</p>
+        <p class="post-cite">2026 INSC 664 &middot; Justices Sanjay Karol &amp; Nongmeikapam Kotiswar Singh &middot; Art. 54, Limitation Act, 1963</p>
+      </a>
+
+      <a class="post-card" href="/blog/12-mact-itr-income-assessment-motor-accident-compensation">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">14 July 2026</span>
+        </div>
+        <h2>Supreme Court's ITR Rule for Motor Accident Compensation: Rashmirekha Tripathy v. Sriram General Insurance</h2>
+        <p>A widow's appeal over a construction businessman's income leads the Supreme Court to lay down a structured rule on using Income Tax Returns to assess income in MACT claims &mdash; and to reject mechanical averaging where the returns show a growth trend.</p>
+        <p class="post-cite">2026 INSC 661 &middot; Justices Sanjay Karol &amp; Nongmeikapam Kotiswar Singh &middot; S. 166, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/11-khimji-bhai-jadeja-clubbing-firs-same-transaction">
+        <div class="post-meta">
+          <span class="post-category">Criminal</span>
+          <span class="post-date">13 July 2026</span>
+        </div>
+        <h2>State (NCT) of Delhi v. Khimji Bhai Jadeja: Supreme Court Settles When Multiple FIRs Can Be Clubbed Into One</h2>
+        <p>In a Rs 46-crore, 1,852-victim cheating case, the Supreme Court sets out a non-cumulative triple test for the "same transaction" — and holds that a Sessions Court's reference on FIR-clubbing was premature while investigation was still ongoing.</p>
+        <p class="post-cite">2026 INSC 25 &middot; Justices Sanjay Kumar &amp; Alok Aradhe &middot; Ss. 218&ndash;223 &amp; 395(2), CrPC</p>
+      </a>
+
+      <a class="post-card" href="/blog/10-mact-legal-heirs-entitled-compensation-not-dependents">
+        <div class="post-meta">
+          <span class="post-category">MACT</span>
+          <span class="post-date">12 July 2026</span>
+        </div>
+        <h2>MACT Compensation Is Not Just for Dependents: P&amp;H High Court Reaffirms Legal Heirs' Right</h2>
+        <p>A vehicle owner's appeal against a two-decade-old MACT award fails — the High Court holds that the right to claim compensation under the Motor Vehicles Act belongs to legal heirs generally, not only to those who were financially dependent on the deceased.</p>
+        <p class="post-cite">P&amp;H HC, reported 4 May 2026 &middot; Justice Virinder Aggarwal &middot; Ss. 166 &amp; 168, Motor Vehicles Act, 1988</p>
+      </a>
+
+      <a class="post-card" href="/blog/9-bona-fide-requirement-eviction-tenant">
+        <div class="post-meta">
+          <span class="post-category">Civil Law</span>
+          <span class="post-date">12 July 2026</span>
+        </div>
+        <h2>Bona Fide Requirement in Eviction: P&amp;H High Court Says a Tenant Cannot Dictate Terms to the Landlord</h2>
+        <p>A Ludhiana shop tenant's eviction is upheld — the High Court holds that a trustee-landlord can maintain an eviction petition, and that a tenant cannot defeat a bona fide requirement by proposing how else the landlord should manage.</p>
+        <p class="post-cite">P&amp;H HC, reported 4 June 2026 &middot; Justice Sudeepti Sharma &middot; S. 13, East Punjab Urban Rent Restriction Act, 1949</p>
+      </a>
+
+      <a class="post-card" href="/blog/8-when-maintenance-can-be-denied-to-wife">
+        <div class="post-meta">
+          <span class="post-category">Matrimonial</span>
+          <span class="post-date">12 July 2026</span>
+        </div>
+        <h2>When Can Maintenance Legally Be Denied to a Wife?</h2>
+        <p>From a Punjab &amp; Haryana High Court ruling that photographs don't prove adultery, to the Supreme Court's word on desertion in Rohtash Singh &mdash; the statutory grounds and case law that decide when a maintenance claim can actually be refused.</p>
+        <p class="post-cite">(2000) 3 SCC 180 &middot; P&amp;H HC, 12 May 2026 &middot; Ss. 24&ndash;25, Hindu Marriage Act</p>
+      </a>
+
+      <a class="post-card" href="/blog/7-ndps-procedural-lapses-leading-to-acquittal">
+        <div class="post-meta">
+          <span class="post-category">Criminal</span>
+          <span class="post-date">12 July 2026</span>
+        </div>
+        <h2>NDPS Act: The Procedural Lapses That Most Often Lead to Acquittal</h2>
+        <p>From a Constitution Bench's Section 50 rule to a March 2026 Supreme Court acquittal over a "third option" search — the search, seizure and sampling lapses under Sections 42, 50 and 52A that most often unravel NDPS convictions.</p>
+        <p class="post-cite">2026 INSC 240 &middot; (1999) 6 SCC 172 &middot; (2009) 8 SCC 539 &middot; (2016) 3 SCC 379</p>
+      </a>
+
+      <a class="post-card" href="/blog/6-written-grounds-of-arrest-supreme-court-doctrine">
+        <div class="post-meta">
+          <span class="post-category">Criminal</span>
+          <span class="post-date">12 July 2026</span>
+        </div>
+        <h2>Written Grounds of Arrest: How the Supreme Court Turned a PMLA Safeguard Into a Rule for Every Arrest</h2>
+        <p>From Pankaj Bansal's PMLA ruling to Vihaan Kumar's Gurugram FIR to a November 2025 universal mandate — tracing how "grounds of arrest" went from an oral formality to a written constitutional requirement for every arrest in India.</p>
+        <p class="post-cite">2023 INSC 866 &middot; 2024 INSC 414 &middot; 2025 INSC 162 &middot; 2025 INSC 1288</p>
+      </a>
+
+      <a class="post-card" href="/blog/1-shiv-kumar-v-state-of-haryana-juvenile-justice">
+        <div class="post-meta">
+          <span class="post-category">Criminal</span>
+          <span class="post-date">10 July 2026</span>
+        </div>
+        <h2>Shiv Kumar v. State of Haryana: P&amp;H High Court Cuts Rape Sentence to Time Served, Applies Juvenile Justice Act 2000 Retrospectively</h2>
+        <p>A 2001 rape conviction stands, but the sentence falls — the High Court holds the accused was a juvenile in 1999 and applies the Juvenile Justice Act's age-18 threshold retrospectively, 25 years on.</p>
+        <p class="post-cite">2026 LiveLaw (PH) 220 &middot; Justice Subhas Mehla</p>
+      </a>
+
+      <a class="post-card" href="/blog/3-satta-ram-v-state-of-punjab-ndps-fsl-chain-of-custody">
+        <div class="post-meta">
+          <span class="post-category">Criminal</span>
+          <span class="post-date">9 December 2024</span>
+        </div>
+        <h2>Satta Ram v. State of Punjab: P&amp;H High Court Acquits Opium Accused Over Broken FSL Chain of Custody</h2>
+        <p>A 20 kg opium recovery and 12-year sentence unravel two decades later — no endorsement re-sealing the FSL sample, and no homogeneous mixing of the bulk seizure before sampling.</p>
+        <p class="post-cite">2024 NCPHHC 163565 &middot; Justices Sureshwar Thakur &amp; Sudeepti Sharma</p>
+      </a>
+
+      <a class="post-card" href="/blog/5-common-intention-vs-common-object-section-34-149-ipc">
+        <div class="post-meta">
+          <span class="post-category">Criminal</span>
+          <span class="post-date">25 May 2023</span>
+        </div>
+        <h2>Common Intention vs. Common Object: Section 34 and Section 149 IPC, from Jagtar Singh v. State of Punjab to the Privy Council Classics</h2>
+        <p>A P&amp;H High Court acquittal for want of proven common object, read alongside Barendra Kumar Ghosh, Mahbub Shah, Mizaji and Pandurang &mdash; the complete doctrinal map of constructive liability in group crime.</p>
+        <p class="post-cite">2023:PHHC:075694-DB &middot; Justices Ritu Bahri &amp; Manisha Batra</p>
+      </a>
+
+      <a class="post-card" href="/blog/4-section-91-crpc-document-production-charge-stage">
+        <div class="post-meta">
+          <span class="post-category">Criminal</span>
+          <span class="post-date">Updated 2026 &middot; Doctrine from 2000&ndash;2019</span>
+        </div>
+        <h2>Section 91 CrPC and Document Production at the Charge Stage: From Om Prakash v. CBI to a Charkhi Dadri Sessions Court Order</h2>
+        <p>Tracing the doctrine on summoning documents withheld from the chargesheet — Om Prakash Sharma v. CBI, Nitya Dharmananda v. Gopal Sheelum Reddy, and a Charkhi Dadri ASJ order preserving records for later production.</p>
+        <p class="post-cite">AIR 2000 SC 2335 &middot; [2017] 12 SCR 118 &middot; ASJ Charkhi Dadri, 2019</p>
+      </a>
+
+      <a class="post-card" href="/blog/2-delhi-race-club-v-state-of-up-cheating-criminal-breach-of-trust">
+        <div class="post-meta">
+          <span class="post-category">Criminal</span>
+          <span class="post-date">23 August 2024</span>
+        </div>
+        <h2>Delhi Race Club v. State of Uttar Pradesh: Cheating and Criminal Breach of Trust Cannot Co-Exist</h2>
+        <p>An unpaid seller's complaint under Sections 406 and 420 IPC is quashed — the Supreme Court holds the two offences are mutually exclusive on the same facts, and non-payment for goods sold is a civil, not criminal, wrong.</p>
+        <p class="post-cite">2024 INSC 626 &middot; Justices J.B. Pardiwala &amp; Manoj Misra</p>
+      </a>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Vikram Panwar, Advocate &nbsp;&middot;&nbsp; Charkhi Dadri &amp; Bhiwani &nbsp;&middot;&nbsp; All rights reserved</p>
+  </footer>
+
+</body>
+</html>
